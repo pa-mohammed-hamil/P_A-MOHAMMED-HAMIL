@@ -1,0 +1,1287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>P A Mohammed Hamil | AI Engineer & Software Developer</title>
+
+  <meta name="description" content="Explore P A Mohammed Hamil's engineering portfolio featuring Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, RAG, Data Engineering and Software Development.">
+
+  <meta name="keywords" content="AI Engineer, Machine Learning Engineer, Generative AI, Agentic AI, Python, RAG, Data Engineering, Software Developer, P A Mohammed Hamil">
+
+  <meta name="author" content="P A Mohammed Hamil">
+  <meta name="theme-color" content="#080c16">
+
+  <meta property="og:title" content="P A Mohammed Hamil | HAMIL.AI">
+  <meta property="og:description" content="Building intelligent systems and next-generation AI applications.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="public/og-image.png">
+
+  <link rel="icon" href="public/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      color-scheme: dark;
+
+      --bg: #080c16;
+      --surface: #101827;
+      --surface2: #131e30;
+      --line: rgba(148,163,184,.15);
+
+      --blue: #4388ff;
+      --cyan: #43d9ff;
+      --purple: #9775ff;
+
+      --text: #f4f7ff;
+      --muted: #9baac0;
+
+      --gradient: linear-gradient(110deg,#4388ff,#43d9ff);
+      --font: 'Inter',Arial,sans-serif;
+
+      --container: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse at 15% 5%,rgba(40,110,255,.13),transparent 35%),
+        radial-gradient(ellipse at 90% 40%,rgba(40,200,255,.07),transparent 35%);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(var(--container),90%);
+      margin: auto;
+    }
+
+    .mono {
+      font-family: 'DM Mono',monospace;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(30px,4vw,44px);
+      letter-spacing: -1.8px;
+      line-height: 1.2;
+      margin-top: 12px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      max-width: 650px;
+      margin-top: 12px;
+    }
+
+    /* Navigation */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8,12,22,.86);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -.7px;
+    }
+
+    .brand-icon {
+      width: 37px;
+      height: 37px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      color: white;
+      background: var(--gradient);
+      box-shadow: 0 0 25px rgba(67,136,255,.3);
+    }
+
+    .brand span {
+      color: var(--cyan);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      transition: .2s;
+    }
+
+    nav a:hover,
+    nav a[aria-current="page"] {
+      color: var(--cyan);
+    }
+
+    .nav-contact {
+      padding: 10px 17px;
+      border: 1px solid rgba(67,136,255,.5);
+      border-radius: 7px;
+      color: var(--text);
+    }
+
+    .menu-btn {
+      display: none;
+      color: white;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      padding: 9px 13px;
+      cursor: pointer;
+    }
+
+    /* Buttons */
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 21px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid var(--line);
+      transition: .25s;
+    }
+
+    .btn-primary {
+      background: var(--gradient);
+      color: white;
+      border: none;
+      box-shadow: 0 8px 30px rgba(67,136,255,.2);
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,.025);
+      color: var(--text);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(67,136,255,.2);
+    }
+
+    /* Hero */
+
+    .hero {
+      min-height: 690px;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      align-items: center;
+      gap: 55px;
+      padding: 85px 0;
+    }
+
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 13px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.025);
+      border-radius: 30px;
+      color: var(--muted);
+      font-size: 11px;
+      margin-bottom: 25px;
+    }
+
+    .availability-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #48d99b;
+      box-shadow: 0 0 12px #48d99b;
+    }
+
+    .hero h1 {
+      font-size: clamp(43px,6vw,76px);
+      line-height: 1.09;
+      letter-spacing: -4px;
+      margin-bottom: 20px;
+    }
+
+    .hero-description {
+      max-width: 570px;
+      color: var(--muted);
+      font-size: 16px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 30px;
+    }
+
+    .hero-tags span {
+      color: #b6c9e9;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.025);
+      padding: 6px 11px;
+      border-radius: 5px;
+      font-size: 11px;
+    }
+
+    /* Hero visual */
+
+    .hero-visual {
+      min-height: 410px;
+      position: relative;
+      display: grid;
+      place-items: center;
+    }
+
+    .orb {
+      position: absolute;
+      width: 310px;
+      height: 310px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%,#50bfff,#2456c6 45%,#101827 75%);
+      filter: blur(1px);
+      opacity: .85;
+      box-shadow:
+        0 0 80px rgba(67,136,255,.3),
+        inset -20px -20px 60px rgba(0,0,0,.5);
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .orbit {
+      position: absolute;
+      width: 390px;
+      height: 160px;
+      border: 1px solid rgba(67,190,255,.35);
+      border-radius: 50%;
+      transform: rotate(-30deg);
+    }
+
+    .orbit-two {
+      transform: rotate(50deg);
+      width: 350px;
+      height: 190px;
+      border-color: rgba(151,117,255,.35);
+    }
+
+    .visual-card {
+      position: relative;
+      z-index: 2;
+      width: min(290px,85%);
+      padding: 24px;
+      background: rgba(14,24,42,.82);
+      border: 1px solid rgba(100,170,255,.3);
+      backdrop-filter: blur(18px);
+      border-radius: 15px;
+      box-shadow: 0 20px 70px rgba(0,0,0,.4);
+    }
+
+    .visual-card h3 {
+      font-size: 16px;
+      margin: 13px 0;
+    }
+
+    .visual-card p {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .visual-icon {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: rgba(67,136,255,.17);
+      color: var(--cyan);
+      font-size: 22px;
+    }
+
+    .visual-line {
+      height: 5px;
+      background: #25334b;
+      border-radius: 10px;
+      margin-top: 13px;
+      overflow: hidden;
+    }
+
+    .visual-line span {
+      display: block;
+      height: 100%;
+      width: 75%;
+      background: var(--gradient);
+      border-radius: inherit;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0) }
+      50% { transform: translateY(-16px) }
+    }
+
+    /* Metrics */
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: rgba(255,255,255,.025);
+      overflow: hidden;
+    }
+
+    .metric {
+      padding: 27px;
+      text-align: center;
+      border-right: 1px solid var(--line);
+    }
+
+    .metric:last-child {
+      border: none;
+    }
+
+    .metric strong {
+      display: block;
+      font-size: 33px;
+      letter-spacing: -1px;
+      color: var(--cyan);
+    }
+
+    .metric span {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* Project cards */
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
+    }
+
+    .project-card {
+      background: linear-gradient(145deg,#131f33,#0e1625);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: .3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(67,136,255,.6);
+      box-shadow: 0 15px 40px rgba(0,0,0,.25);
+    }
+
+    .project-art {
+      height: 175px;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at 50% 50%,rgba(67,136,255,.25),transparent 65%),
+        linear-gradient(135deg,#15294a,#101827);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .project-art span {
+      font-size: 53px;
+      filter: drop-shadow(0 0 20px rgba(67,136,255,.5));
+    }
+
+    .project-content {
+      padding: 23px;
+    }
+
+    .project-category {
+      color: var(--cyan);
+      font-family: 'DM Mono',monospace;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .project-content h3 {
+      font-size: 19px;
+      margin: 10px 0;
+    }
+
+    .project-content p {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+      min-height: 68px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 17px;
+    }
+
+    .tags span {
+      background: rgba(67,136,255,.08);
+      color: #a9c8ff;
+      border: 1px solid rgba(67,136,255,.16);
+      border-radius: 5px;
+      padding: 4px 8px;
+      font-size: 10px;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin-top: 18px;
+      color: var(--cyan);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .project-disclaimer {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 25px;
+    }
+
+    /* Skills */
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 17px;
+    }
+
+    .skill-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      padding: 25px;
+    }
+
+    .skill-card h3 {
+      font-size: 16px;
+      margin-bottom: 15px;
+    }
+
+    .skill-card p {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 2;
+    }
+
+    /* About */
+
+    .about-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      padding: 38px;
+      background: linear-gradient(130deg,#111f36,#101827);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+    }
+
+    .about-box h3 {
+      font-size: 25px;
+      margin: 12px 0;
+    }
+
+    .about-box p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .about-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .about-item {
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 12px;
+      font-size: 12px;
+    }
+
+    .about-item span {
+      color: var(--muted);
+    }
+
+    /* Contact */
+
+    .contact-box {
+      text-align: center;
+      padding: 65px 25px;
+      border: 1px solid rgba(67,136,255,.3);
+      background:
+        radial-gradient(ellipse at center,rgba(67,136,255,.13),transparent 70%),
+        var(--surface);
+      border-radius: 15px;
+    }
+
+    .contact-box h2 {
+      font-size: clamp(30px,4vw,45px);
+      margin: 15px 0;
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      max-width: 580px;
+      margin: 0 auto 25px;
+      font-size: 13px;
+    }
+
+    /* Footer */
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 30px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    footer p,
+    footer a {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    footer a:hover {
+      color: var(--cyan);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 17px;
+    }
+
+    /* Accessibility and responsive */
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 10px;
+      z-index: 200;
+      background: white;
+      color: black;
+      padding: 10px;
+    }
+
+    .skip-link:focus {
+      top: 10px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--cyan);
+      outline-offset: 4px;
+    }
+
+    @media(max-width:950px) {
+      .menu-btn {
+        display: block;
+      }
+
+      .nav {
+        flex-wrap: wrap;
+        padding: 17px 0;
+      }
+
+      nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 15px 0;
+      }
+
+      nav.open {
+        display: flex;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 0;
+      }
+
+      .hero-visual {
+        min-height: 360px;
+      }
+
+      .project-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+
+    @media(max-width:600px) {
+      .section {
+        padding: 70px 0;
+      }
+
+      .hero {
+        min-height: auto;
+        gap: 15px;
+      }
+
+      .hero h1 {
+        letter-spacing: -2.5px;
+      }
+
+      .hero-visual {
+        min-height: 320px;
+      }
+
+      .orb {
+        width: 220px;
+        height: 220px;
+      }
+
+      .orbit {
+        width: 280px;
+      }
+
+      .metrics {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .metric:nth-child(2) {
+        border-right: none;
+      }
+
+      .metric:nth-child(-n+2) {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .project-grid,
+      .skills-grid,
+      .about-box {
+        grid-template-columns: 1fr;
+      }
+
+      .about-box {
+        padding: 23px;
+        gap: 25px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+  <div class="container nav">
+
+    <a href="index.html" class="brand">
+      <span class="brand-icon">H</span>
+      HAMIL<span>.AI</span>
+    </a>
+
+    <button class="menu-btn"
+      id="menuBtn"
+      aria-expanded="false"
+      aria-controls="navigation">
+      ☰ Menu
+    </button>
+
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="video-demos.html">Demos</a>
+      <a href="resume.html">Résumé</a>
+      <a href="contact.html" class="nav-contact">Contact ↗</a>
+    </nav>
+
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+
+  <section class="container hero">
+
+    <div>
+
+      <div class="availability">
+        <span class="availability-dot"></span>
+        OPEN TO ENTRY-LEVEL OPPORTUNITIES
+      </div>
+
+      <div class="mono">AI & SOFTWARE ENGINEERING PORTFOLIO</div>
+
+      <h1>
+        Building the
+        <span class="gradient-text">Intelligent</span>
+        Future.
+        <br>
+        I'm Mohammed Hamil.
+      </h1>
+
+      <p class="hero-description">
+        Aspiring AI and Software Engineer with a strong interest
+        in Artificial Intelligence, Machine Learning, Generative AI,
+        Agentic Systems, Data Engineering and intelligent software
+        applications. Focused on designing scalable and practical
+        technology solutions.
+      </p>
+
+      <div class="hero-actions">
+        <a href="projects.html" class="btn btn-primary">
+          Explore Projects ↗
+        </a>
+
+        <a href="resume.html" class="btn btn-secondary">
+          View Résumé ↓
+        </a>
+      </div>
+
+      <div class="hero-tags">
+        <span>Python</span>
+        <span>Artificial Intelligence</span>
+        <span>GenAI & RAG</span>
+        <span>Agentic AI</span>
+        <span>Data Engineering</span>
+        <span>Software Development</span>
+      </div>
+
+    </div>
+
+    <div class="hero-visual" aria-label="Abstract AI technology illustration">
+
+      <div class="orb"></div>
+      <div class="orbit"></div>
+      <div class="orbit orbit-two"></div>
+
+      <div class="visual-card">
+
+        <div class="mono">HAMIL.AI / CORE</div>
+
+        <div class="visual-icon">✧</div>
+
+        <h3>Intelligence Engine</h3>
+
+        <p>
+          AI · Machine Learning · Generative Systems
+        </p>
+
+        <div class="visual-line">
+          <span></span>
+        </div>
+
+        <p style="margin-top:13px">
+          Engineering intelligent possibilities.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+
+  <section class="container">
+    <div class="metrics">
+
+      <div class="metric">
+        <strong>500+</strong>
+        <span>Problems Solved</span>
+      </div>
+
+      <div class="metric">
+        <strong>Python</strong>
+        <span>HackerRank</span>
+      </div>
+
+      <div class="metric">
+        <strong>SQL</strong>
+        <span>HackerRank</span>
+      </div>
+
+      <div class="metric">
+        <strong>DSA</strong>
+        <span>Problem Solving</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+
+  <section class="container section">
+
+    <div class="section-heading">
+      <div class="mono">01 / SELECTED WORK</div>
+      <h2>Engineering <span class="gradient-text">Intelligence.</span></h2>
+      <p>
+        Explore proposed AI architectures, intelligent applications
+        and engineering concepts across multiple industries.
+      </p>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-art"><span>◈</span></div>
+        <div class="project-content">
+          <div class="project-category">Enterprise Generative AI</div>
+          <h3>Lexora AI</h3>
+          <p>
+            Enterprise document intelligence with advanced RAG,
+            GraphRAG, multi-agent workflows and secure knowledge retrieval.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>LLMs</span><span>RAG</span>
+            <span>GraphRAG</span>
+          </div>
+          <a href="projects/lexora-ai/index.html" class="project-link">
+            Explore Architecture ↗
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-art"><span>⌁</span></div>
+        <div class="project-content">
+          <div class="project-category">Financial Intelligence</div>
+          <h3>FinCo AI</h3>
+          <p>
+            Financial analytics, forecasting, intelligent
+            reconciliation and AI-powered decision support.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>SQL</span><span>ML</span>
+            <span>Analytics</span>
+          </div>
+          <a href="projects/finco-ai/index.html" class="project-link">
+            Explore Architecture ↗
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-art"><span>⬡</span></div>
+        <div class="project-content">
+          <div class="project-category">Industrial AI</div>
+          <h3>Industrial AI 4.0</h3>
+          <p>
+            Predictive maintenance, industrial computer vision,
+            safety monitoring and emergency intelligence.
+          </p>
+          <div class="tags">
+            <span>Python</span><span>Computer Vision</span>
+            <span>IoT</span><span>ML</span>
+          </div>
+          <a href="projects/industrial-ai/index.html" class="project-link">
+            Explore Architecture ↗
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-art"><span>▦</span></div>
+        <div class="project-content">
+          <div class="project-category">Retail Intelligence</div>
+          <h3>Retail Intelligence & GenAI</h3>
+          <p>
+            Intelligent retail analytics, conversational shopping
+            intelligence and AI-powered business insights.
+          </p>
+          <div class="tags">
+            <span>GenAI</span><span>Analytics</span><span>Agents</span>
+          </div>
+          <a href="projects.html" class="project-link">Explore Project ↗</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-art"><span>⌘</span></div>
+        <div class="project-content">
+          <div class="project-category">Agentic AI / Supply Chain</div>
+          <h3>Supply Chain Optimization</h3>
+          <p>
+            Proposed agentic planning architecture for intelligent
+            supply-chain operations and optimization.
+          </p>
+          <div class="tags">
+            <span>Agentic AI</span><span>Optimization</span><span>Data</span>
+          </div>
+          <a href="projects.html" class="project-link">Explore Project ↗</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-art"><span>⌖</span></div>
+        <div class="project-content">
+          <div class="project-category">Disaster Response AI</div>
+          <h3>Kerala Flood Relief Agent 3.0</h3>
+          <p>
+            Proposed disaster intelligence platform with emergency
+            coordination, live tracking and predictive risk alerts.
+          </p>
+          <div class="tags">
+            <span>AI Agents</span><span>GPS</span><span>Prediction</span>
+          </div>
+          <a href="projects.html" class="project-link">Explore Project ↗</a>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-art"><span>◉</span></div>
+        <div class="project-content">
+          <div class="project-category">Physical AI & Robotics</div>
+          <h3>Autonomous Robotics Platform</h3>
+          <p>
+            Proposed intelligent robotics architecture exploring
+            autonomous systems, perception and AI-driven control.
+          </p>
+          <div class="tags">
+            <span>Robotics</span><span>Computer Vision</span>
+            <span>AI</span>
+          </div>
+          <a href="projects.html" class="project-link">Explore Project ↗</a>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="project-disclaimer">
+      Note: These projects represent proposed portfolio architectures
+      and concepts. Individual implementation and deployment status
+      should be verified on their respective project pages.
+    </p>
+
+    <div style="margin-top:30px">
+      <a href="projects.html" class="btn btn-secondary">
+        View All Projects →
+      </a>
+    </div>
+
+  </section>
+
+  <!-- SKILLS -->
+
+  <section class="container section">
+
+    <div class="section-heading">
+      <div class="mono">02 / TECHNICAL EXPERTISE</div>
+      <h2>Technology <span class="gradient-text">Stack.</span></h2>
+      <p>
+        Core technologies and engineering domains I study,
+        explore and work with.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+
+      <article class="skill-card">
+        <h3>⌘ Programming</h3>
+        <p>Python · SQL · JavaScript · TypeScript · OOP · DSA</p>
+      </article>
+
+      <article class="skill-card">
+        <h3>✧ Artificial Intelligence</h3>
+        <p>Machine Learning · Deep Learning · NLP · Computer Vision · PyTorch · TensorFlow</p>
+      </article>
+
+      <article class="skill-card">
+        <h3>◈ Generative AI</h3>
+        <p>LLMs · RAG · GraphRAG · LangChain · LangGraph · MCP · Vector Databases</p>
+      </article>
+
+      <article class="skill-card">
+        <h3>⚙ Backend Engineering</h3>
+        <p>FastAPI · Flask · REST APIs · Pydantic · PostgreSQL · Redis</p>
+      </article>
+
+      <article class="skill-card">
+        <h3>⬡ Data Engineering</h3>
+        <p>ETL · Data Pipelines · SQL · Airflow · Spark · Kafka</p>
+      </article>
+
+      <article class="skill-card">
+        <h3>☁ Cloud & DevOps</h3>
+        <p>AWS · Docker · Kubernetes · Git · CI/CD · MLOps · LLMOps</p>
+      </article>
+
+    </div>
+
+    <div style="margin-top:30px">
+      <a href="skills.html" class="btn btn-secondary">
+        Explore Technical Skills →
+      </a>
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="container section">
+
+    <div class="about-box">
+
+      <div>
+        <div class="mono">03 / ABOUT ME</div>
+
+        <h3>
+          Engineering with
+          <span class="gradient-text">Purpose.</span>
+        </h3>
+
+        <p>
+          I am P A Mohammed Hamil, a Bachelor of Computer Applications
+          graduate from the University of Calicut, interested in
+          building intelligent software systems and exploring
+          emerging technologies.
+        </p>
+
+        <p>
+          My interests span AI engineering, Generative AI,
+          agentic workflows, machine learning, backend engineering,
+          data systems and cloud technologies.
+        </p>
+
+        <a href="about.html" class="project-link">
+          More About Me ↗
+        </a>
+      </div>
+
+      <div class="about-list">
+
+        <div class="about-item">
+          <strong>Education</strong>
+          <span>BCA · University of Calicut</span>
+        </div>
+
+        <div class="about-item">
+          <strong>Career Level</strong>
+          <span>Entry Level / Fresher</span>
+        </div>
+
+        <div class="about-item">
+          <strong>Primary Interest</strong>
+          <span>AI & Software Engineering</span>
+        </div>
+
+        <div class="about-item">
+          <strong>Location</strong>
+          <span>Kerala, India</span>
+        </div>
+
+        <div class="about-item">
+          <strong>Opportunities</strong>
+          <span>India & International</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section class="container section">
+
+    <div class="contact-box">
+
+      <div class="mono">04 / LET'S CONNECT</div>
+
+      <h2>
+        Let's Build Something
+        <span class="gradient-text">Intelligent.</span>
+      </h2>
+
+      <p>
+        Interested in AI engineering, software development,
+        innovative technologies or professional opportunities?
+        Let's connect.
+      </p>
+
+      <a href="mailto:pa.mohammedhamil89@gmail.com"
+         class="btn btn-primary">
+        Get In Touch ↗
+      </a>
+
+      <a href="resume.html" class="btn btn-secondary">
+        View Résumé
+      </a>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+
+    <div>
+      <strong>HAMIL<span class="gradient-text">.AI</span></strong>
+      <p>© <span id="year"></span> P A Mohammed Hamil. All rights reserved.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="https://github.com/pa-mohammed-hamil"
+         target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+      <a href="https://www.linkedin.com/"
+         target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+      <a href="mailto:pa.mohammedhamil89@gmail.com">Email ↗</a>
+
+      <a href="#main">Back to Top ↑</a>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navigation = document.getElementById('navigation');
+
+  menuBtn.addEventListener('click', () => {
+    const expanded = menuBtn.getAttribute('aria-expanded') === 'true';
+
+    menuBtn.setAttribute('aria-expanded', String(!expanded));
+    navigation.classList.toggle('open', !expanded);
+  });
+
+  navigation.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navigation.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 950) {
+      navigation.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  document.getElementById('year').textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>

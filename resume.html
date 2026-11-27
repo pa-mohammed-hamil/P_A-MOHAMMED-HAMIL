@@ -1,0 +1,1257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="P A Mohammed Hamil — BCA graduate, aspiring AI/ML and Full-Stack Engineer. Resume, technical expertise, achievements and portfolio.">
+<title>Resume | P A Mohammed Hamil — HAMIL.AI</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#080d18;
+  --surface:#101a2c;
+  --surface2:#14213a;
+  --border:rgba(148,170,210,.16);
+  --blue:#60a5fa;
+  --cyan:#22d3ee;
+  --purple:#a78bfa;
+  --green:#4ade80;
+  --text:#f1f5ff;
+  --muted:#94a3b8;
+  --gradient:linear-gradient(120deg,#60a5fa,#22d3ee,#a78bfa);
+  font-family:'Inter',Arial,sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth}
+
+body{
+  background:
+    radial-gradient(ellipse at 10% 0%,rgba(37,99,235,.13),transparent 38%),
+    radial-gradient(ellipse at 90% 30%,rgba(124,58,237,.10),transparent 38%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.65;
+}
+
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+
+.container{
+  width:min(1180px,92%);
+  margin:auto;
+}
+
+/* NAVIGATION */
+
+header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(8,13,24,.90);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--border);
+}
+
+.navbar{
+  min-height:75px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.brand{
+  font-size:21px;
+  font-weight:900;
+  letter-spacing:-1px;
+}
+
+.brand span{color:var(--cyan)}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:22px;
+}
+
+.nav-links a{
+  color:var(--muted);
+  font-size:13px;
+  transition:.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{color:var(--cyan)}
+
+.menu-btn{
+  display:none;
+  padding:9px 13px;
+  color:white;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:8px;
+}
+
+/* HERO */
+
+.hero{
+  padding:75px 0 35px;
+  display:grid;
+  grid-template-columns:1.5fr .5fr;
+  gap:35px;
+  align-items:center;
+}
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:7px 14px;
+  border:1px solid rgba(96,165,250,.3);
+  background:rgba(37,99,235,.09);
+  border-radius:30px;
+  color:var(--cyan);
+  font:11px 'DM Mono',monospace;
+  letter-spacing:1px;
+}
+
+.pulse{
+  width:7px;
+  height:7px;
+  background:var(--green);
+  border-radius:50%;
+  box-shadow:0 0 12px var(--green);
+}
+
+.hero h1{
+  margin:23px 0 10px;
+  font-size:clamp(38px,6vw,65px);
+  line-height:1.12;
+  letter-spacing:-3px;
+  font-weight:900;
+}
+
+.gradient-text{
+  background:var(--gradient);
+  color:transparent;
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+
+.hero h2{
+  font-size:17px;
+  color:#cbd5e1;
+  font-weight:600;
+  margin-bottom:17px;
+}
+
+.hero p{
+  max-width:690px;
+  font-size:14px;
+  color:var(--muted);
+}
+
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:25px;
+}
+
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  padding:11px 17px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:8px;
+  color:var(--text);
+  font-size:12px;
+  font-weight:700;
+  transition:.2s;
+}
+
+.btn.primary{
+  background:linear-gradient(110deg,#2563eb,#0891b2);
+  border:0;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  border-color:var(--blue);
+}
+
+/* PROFILE CARD */
+
+.profile-card{
+  padding:26px 20px;
+  background:linear-gradient(145deg,#14213a,#0e1728);
+  border:1px solid var(--border);
+  border-radius:15px;
+  text-align:center;
+}
+
+.avatar{
+  width:86px;
+  height:86px;
+  display:grid;
+  place-items:center;
+  margin:0 auto 16px;
+  border-radius:24px;
+  background:var(--gradient);
+  color:#08111e;
+  font-size:29px;
+  font-weight:900;
+}
+
+.profile-card h3{
+  font-size:16px;
+}
+
+.profile-card p{
+  font-size:12px;
+  color:var(--muted);
+  margin:4px 0 17px;
+}
+
+.profile-info{
+  border-top:1px solid var(--border);
+  padding-top:14px;
+  text-align:left;
+}
+
+.profile-info div{
+  margin:10px 0;
+  font-size:11px;
+  color:var(--muted);
+  overflow-wrap:anywhere;
+}
+
+.profile-info strong{
+  display:block;
+  color:#dbeafe;
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+/* SECTION */
+
+section{scroll-margin-top:95px}
+
+.section-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:15px;
+  margin:58px 0 22px;
+  padding-bottom:15px;
+  border-bottom:1px solid var(--border);
+}
+
+.kicker{
+  display:block;
+  color:var(--cyan);
+  font:11px 'DM Mono',monospace;
+  letter-spacing:2px;
+  margin-bottom:7px;
+}
+
+.section-heading h2{
+  font-size:clamp(23px,4vw,32px);
+  letter-spacing:-1px;
+}
+
+.section-heading p{
+  color:var(--muted);
+  font-size:11px;
+}
+
+/* SUMMARY */
+
+.summary{
+  padding:25px;
+  background:linear-gradient(120deg,rgba(37,99,235,.12),rgba(20,33,58,.75));
+  border:1px solid rgba(96,165,250,.2);
+  border-radius:13px;
+}
+
+.summary p{
+  color:#c2d0e3;
+  font-size:14px;
+  line-height:1.9;
+}
+
+/* CAREER INTERESTS */
+
+.interests{
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+}
+
+.interests span{
+  padding:8px 12px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  color:#dbeafe;
+  font-size:11px;
+  border-radius:7px;
+}
+
+/* EXPERIENCE */
+
+.experience{
+  padding:23px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+.experience h3{
+  font-size:16px;
+  margin-bottom:5px;
+}
+
+.experience .sub{
+  font-size:11px;
+  color:var(--cyan);
+  margin-bottom:12px;
+}
+
+.experience p{
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* EDUCATION */
+
+.education{
+  padding:24px;
+  background:linear-gradient(145deg,#14213a,#101a2c);
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+.education h3{
+  font-size:18px;
+  margin-bottom:7px;
+}
+
+.education .course{
+  color:var(--cyan);
+  font-size:13px;
+  font-weight:600;
+}
+
+.education p{
+  color:var(--muted);
+  font-size:12px;
+  margin-top:8px;
+}
+
+/* PROJECTS */
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:15px;
+}
+
+.project{
+  padding:21px;
+  border:1px solid var(--border);
+  background:var(--surface);
+  border-radius:12px;
+  transition:.2s;
+}
+
+.project:hover{
+  border-color:var(--blue);
+  transform:translateY(-3px);
+}
+
+.project .number{
+  color:var(--cyan);
+  font:11px 'DM Mono',monospace;
+}
+
+.project h3{
+  font-size:15px;
+  margin:9px 0;
+}
+
+.project p{
+  color:var(--muted);
+  font-size:12px;
+}
+
+.project .type{
+  display:inline-block;
+  margin-top:13px;
+  padding:5px 9px;
+  color:#c4b5fd;
+  background:rgba(139,92,246,.10);
+  border:1px solid rgba(167,139,250,.2);
+  border-radius:5px;
+  font-size:10px;
+}
+
+/* SKILLS */
+
+.skill-groups{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+}
+
+.skill-group{
+  padding:20px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:11px;
+}
+
+.skill-group h3{
+  font-size:14px;
+  margin-bottom:12px;
+}
+
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+}
+
+.tags span{
+  padding:5px 9px;
+  border-radius:5px;
+  background:rgba(148,163,184,.07);
+  border:1px solid rgba(148,163,184,.13);
+  font-size:10px;
+  color:#d5e1f4;
+}
+
+/* ACHIEVEMENTS */
+
+.achievement-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+
+.achievement{
+  padding:22px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:11px;
+}
+
+.achievement strong{
+  display:block;
+  color:var(--cyan);
+  font-size:27px;
+  margin-bottom:5px;
+}
+
+.achievement h3{
+  font-size:13px;
+}
+
+.achievement p{
+  color:var(--muted);
+  font-size:11px;
+  margin-top:5px;
+}
+
+/* CERTIFICATES */
+
+.certificate-list{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+
+.certificate{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  padding:15px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:10px;
+}
+
+.certificate .icon{
+  font-size:23px;
+}
+
+.certificate h3{
+  font-size:12px;
+}
+
+.certificate p{
+  color:var(--muted);
+  font-size:10px;
+}
+
+/* CONTACT */
+
+.contact{
+  margin:60px 0 40px;
+  padding:30px;
+  background:linear-gradient(120deg,rgba(37,99,235,.14),rgba(124,58,237,.10));
+  border:1px solid rgba(96,165,250,.22);
+  border-radius:14px;
+  text-align:center;
+}
+
+.contact h2{
+  font-size:26px;
+  margin-bottom:8px;
+}
+
+.contact p{
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:18px;
+}
+
+.contact-links{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.contact-links a{
+  color:var(--cyan);
+  font-size:12px;
+  overflow-wrap:anywhere;
+}
+
+/* FOOTER */
+
+footer{
+  padding:25px 0;
+  border-top:1px solid var(--border);
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+footer p{
+  color:var(--muted);
+  font-size:11px;
+}
+
+/* PRINT / SAVE AS PDF */
+
+@media print{
+  @page{size:A4;margin:12mm}
+
+  :root{
+    --bg:#ffffff;
+    --surface:#ffffff;
+    --surface2:#ffffff;
+    --text:#111827;
+    --muted:#374151;
+    --border:#d1d5db;
+    --cyan:#075985;
+    --blue:#1d4ed8;
+  }
+
+  body{
+    background:white!important;
+    color:#111827!important;
+    font-size:10pt;
+  }
+
+  header,.hero-actions,footer,.contact,
+  .eyebrow,.btn{
+    display:none!important;
+  }
+
+  .container{
+    width:100%;
+  }
+
+  .hero{
+    display:block;
+    padding:0 0 15px;
+  }
+
+  .hero h1{
+    font-size:29px;
+    letter-spacing:-1px;
+    color:#111827;
+    margin:0 0 8px;
+  }
+
+  .hero h2,.hero p,.section-heading h2,
+  .summary p,.project p,.skill-group h3,
+  .education h3,.experience h3,
+  .achievement h3,.certificate h3{
+    color:#111827!important;
+  }
+
+  .profile-card{
+    display:none;
+  }
+
+  .section-heading{
+    margin:20px 0 10px;
+    padding-bottom:7px;
+  }
+
+  .section-heading h2{font-size:16px}
+
+  .summary,.education,.project,.skill-group,
+  .experience,.achievement,.certificate{
+    background:white!important;
+    border:1px solid #d1d5db!important;
+    break-inside:avoid;
+  }
+
+  .summary p,.project p,.experience p,
+  .education p,.achievement p,.certificate p{
+    font-size:9px;
+  }
+
+  .skill-groups{grid-template-columns:repeat(2,1fr)}
+  .project-grid{grid-template-columns:repeat(2,1fr)}
+  .achievement-grid{grid-template-columns:repeat(3,1fr)}
+  .certificate-list{grid-template-columns:repeat(2,1fr)}
+
+  .tags span,.interests span{
+    color:#111827!important;
+    background:white!important;
+    border:1px solid #d1d5db!important;
+  }
+
+  .gradient-text{
+    color:#075985!important;
+    -webkit-text-fill-color:#075985;
+  }
+
+  .project .type{
+    color:#075985!important;
+  }
+
+  .section-heading,.project,.skill-group,
+  .achievement,.certificate,.education{
+    break-inside:avoid;
+  }
+
+  a{text-decoration:none}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr}
+  .profile-card{max-width:430px}
+}
+
+@media(max-width:700px){
+  .menu-btn{display:block}
+
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:75px;
+    left:0;
+    width:100%;
+    padding:20px 5%;
+    background:#0c1424;
+    border-bottom:1px solid var(--border);
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .nav-links.open{display:flex}
+
+  .project-grid,.skill-groups,
+  .certificate-list{grid-template-columns:1fr}
+
+  .achievement-grid{grid-template-columns:repeat(2,1fr)}
+
+  .hero h1{letter-spacing:-2px}
+}
+
+@media(max-width:420px){
+  .achievement-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="index.html" class="brand">HAMIL<span>.AI</span></a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-expanded="false" aria-controls="navigation">
+      ☰ Menu
+    </button>
+
+    <nav class="nav-links" id="navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="resume.html" class="active">Résumé</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div>
+      <div class="eyebrow">
+        <span class="pulse"></span>
+        ENTRY-LEVEL ENGINEERING PROFESSIONAL
+      </div>
+
+      <h1>
+        P A Mohammed<br>
+        <span class="gradient-text">Hamil.</span>
+      </h1>
+
+      <h2>
+        Aspiring AI/ML Engineer · GenAI Developer · Full-Stack Developer
+      </h2>
+
+      <p>
+        BCA graduate with a strong interest in Software Engineering,
+        Artificial Intelligence, Machine Learning, Generative AI,
+        Agentic AI, Data Engineering and modern application development.
+        Focused on problem solving, technical learning and building
+        intelligent software solutions.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn primary" onclick="window.print()">
+          ↓ Print / Save as PDF
+        </button>
+        <a href="projects.html" class="btn">View Portfolio →</a>
+        <a href="contact.html" class="btn">Contact Me</a>
+      </div>
+    </div>
+
+    <aside class="profile-card">
+      <div class="avatar">HM</div>
+      <h3>P A Mohammed Hamil</h3>
+      <p>BCA Graduate · 2026</p>
+
+      <div class="profile-info">
+        <div>
+          <strong>Location</strong>
+          Kodungallur, Kerala, India
+        </div>
+        <div>
+          <strong>Email</strong>
+          <a href="mailto:pa.mohammedhamil89@gmail.com">
+            pa.mohammedhamil89@gmail.com
+          </a>
+        </div>
+        <div>
+          <strong>Phone</strong>
+          <a href="tel:+918848108656">+91 8848108656</a>
+        </div>
+        <div>
+          <strong>Availability</strong>
+          Entry-level · Open to relocation
+        </div>
+      </div>
+    </aside>
+
+  </section>
+
+  <!-- PROFESSIONAL SUMMARY -->
+
+  <section>
+    <div class="section-heading">
+      <div>
+        <span class="kicker">01 / PROFESSIONAL PROFILE</span>
+        <h2>Professional Summary</h2>
+      </div>
+    </div>
+
+    <div class="summary">
+      <p>
+        Bachelor of Computer Applications graduate from the University
+        of Calicut, interested in developing a career across Software
+        Development, AI Engineering and Full-Stack Application Development.
+        Familiar with Python, SQL, programming fundamentals, data structures
+        and algorithms, web technologies, machine learning concepts,
+        Generative AI and Agentic AI architectures. Interested in building
+        API-driven applications, retrieval-augmented generation systems,
+        intelligent agents and data-oriented solutions. Demonstrates
+        problem-solving commitment through 500+ coding problems and
+        continuous technical learning. Seeking entry-level opportunities
+        where strong fundamentals, adaptability and engineering skills
+        can contribute to real-world development.
+      </p>
+    </div>
+  </section>
+
+  <!-- CAREER TARGETS -->
+
+  <section>
+    <div class="section-heading">
+      <div>
+        <span class="kicker">02 / CAREER DIRECTION</span>
+        <h2>Areas of Interest</h2>
+      </div>
+    </div>
+
+    <div class="interests">
+      <span>AI Engineer</span>
+      <span>Machine Learning Engineer</span>
+      <span>GenAI Engineer</span>
+      <span>Agentic AI Engineer</span>
+      <span>AI Software Engineer</span>
+      <span>LLM Engineer</span>
+      <span>Full-Stack Developer</span>
+      <span>Software Development Engineer</span>
+      <span>Forward Deployed Engineer</span>
+      <span>Backend Developer</span>
+      <span>Data Engineer</span>
+      <span>Data Analyst</span>
+      <span>MLOps Engineer</span>
+      <span>LLMOps Engineer</span>
+      <span>Cloud & DevOps Engineer</span>
+      <span>AI Security</span>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+
+  <section>
+    <div class="section-heading">
+      <div>
+        <span class="kicker">03 / ACADEMIC BACKGROUND</span>
+        <h2>Education</h2>
+      </div>
+    </div>
+
+    <div class="education">
+      <h3>Bachelor of Computer Applications (BCA)</h3>
+      <div class="course">University of Calicut</div>
+      <p>May 2026 · Graduated</p>
+      <p>
+        Academic focus: Computer Applications, programming,
+        database management, computer science fundamentals
+        and software development.
+      </p>
+    </div>
+  </section>
+
+  <!-- TECHNICAL SKILLS -->
+
+  <section>
+    <div class="section-heading">
+      <div>
+        <span class="kicker">04 / TECHNICAL EXPERTISE</span>
+        <h2>Technical Skills</h2>
+      </div>
+      <p>Selected technical competencies</p>
+    </div>
+
+    <div class="skill-groups">
+
+      <article class="skill-group">
+        <h3>Programming & Computer Science</h3>
+        <div class="tags">
+          <span>Python</span>
+          <span>SQL</span>
+          <span>Java</span>
+          <span>C</span>
+          <span>C++</span>
+          <span>JavaScript</span>
+          <span>TypeScript</span>
+          <span>OOP</span>
+          <span>DSA</span>
+          <span>DBMS</span>
+        </div>
+      </article>
+
+      <article class="skill-group">
+        <h3>Full-Stack & Backend Development</h3>
+        <div class="tags">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>React</span>
+          <span>Angular</span>
+          <span>FastAPI</span>
+          <span>Flask</span>
+          <span>REST APIs</span>
+          <span>Node.js Fundamentals</span>
+          <span>PostgreSQL</span>
+          <span>MySQL</span>
+        </div>
+      </article>
+
+      <article class="skill-group">
+        <h3>AI & Machine Learning</h3>
+        <div class="tags">
+          <span>Scikit-learn</span>
+          <span>TensorFlow</span>
+          <span>PyTorch</span>
+          <span>Pandas</span>
+          <span>NumPy</span>
+          <span>OpenCV</span>
+          <span>CNN</span>
+          <span>Transformers</span>
+          <span>Predictive Modeling</span>
+        </div>
+      </article>
+
+      <article class="skill-group">
+        <h3>Generative & Agentic AI</h3>
+        <div class="tags">
+          <span>LLMs</span>
+          <span>RAG</span>
+          <span>Advanced RAG</span>
+          <span>Embeddings</span>
+          <span>FAISS</span>
+          <span>Qdrant</span>
+          <span>LangChain</span>
+          <span>LangGraph</span>
+          <span>MCP</span>
+          <span>Multi-Agent Systems</span>
+        </div>
+      </article>
+
+      <article class="skill-group">
+        <h3>Data Engineering & Analytics</h3>
+        <div class="tags">
+          <span>ETL</span>
+          <span>Data Pipelines</span>
+          <span>Airflow Fundamentals</span>
+          <span>Kafka Fundamentals</span>
+          <span>Excel</span>
+          <span>Power BI</span>
+          <span>EDA</span>
+          <span>Data Visualization</span>
+        </div>
+      </article>
+
+      <article class="skill-group">
+        <h3>Cloud, DevOps & AI Operations</h3>
+        <div class="tags">
+          <span>AWS</span>
+          <span>Azure Fundamentals</span>
+          <span>Docker</span>
+          <span>Kubernetes</span>
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>CI/CD</span>
+          <span>MLOps</span>
+          <span>LLMOps</span>
+          <span>MLflow</span>
+        </div>
+      </article>
+
+      <article class="skill-group">
+        <h3>Mobile & Application Development</h3>
+        <div class="tags">
+          <span>React Native</span>
+          <span>Expo</span>
+          <span>Android Fundamentals</span>
+          <span>iOS Fundamentals</span>
+          <span>Responsive Design</span>
+          <span>API Integration</span>
+        </div>
+      </article>
+
+      <article class="skill-group">
+        <h3>Software Quality & Security</h3>
+        <div class="tags">
+          <span>pytest</span>
+          <span>Postman</span>
+          <span>Unit Testing</span>
+          <span>Debugging</span>
+          <span>SOLID</span>
+          <span>HLD</span>
+          <span>LLD</span>
+          <span>AI Guardrails</span>
+          <span>API Security</span>
+          <span>Responsible AI</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- PORTFOLIO PROJECTS -->
+
+  <section>
+    <div class="section-heading">
+      <div>
+        <span class="kicker">05 / PORTFOLIO & PROJECT ARCHITECTURE</span>
+        <h2>Selected Technical Projects</h2>
+      </div>
+    </div>
+
+    <div class="project-grid">
+
+      <article class="project">
+        <span class="number">PROJECT 01</span>
+        <h3>Lexora AI</h3>
+        <p>
+          Proposed AI-powered legal intelligence and document
+          assistance portfolio architecture.
+        </p>
+        <span class="type">Proposed Portfolio Architecture</span>
+      </article>
+
+      <article class="project">
+        <span class="number">PROJECT 02</span>
+        <h3>FinCo AI – Finance Intelligence</h3>
+        <p>
+          Proposed financial intelligence and CFO copilot architecture
+          using Python and TensorFlow as technology choices.
+        </p>
+        <span class="type">Proposed Portfolio Architecture</span>
+      </article>
+
+      <article class="project">
+        <span class="number">PROJECT 03</span>
+        <h3>Industrial Predictive Maintenance, Safety & Emergency AI 4.0</h3>
+        <p>
+          Proposed industrial intelligence architecture combining
+          predictive maintenance, safety and emergency AI concepts.
+        </p>
+        <span class="type">Proposed Portfolio Architecture</span>
+      </article>
+
+      <article class="project">
+        <span class="number">PROJECT 04</span>
+        <h3>Retail Intelligence & GenAI Copilot</h3>
+        <p>
+          Proposed retail intelligence platform with
+          Generative AI-powered assistance and insights.
+        </p>
+        <span class="type">Proposed Portfolio Architecture</span>
+      </article>
+
+      <article class="project">
+        <span class="number">PROJECT 05</span>
+        <h3>Retail Supply Chain Optimization & Agentic AI</h3>
+        <p>
+          Proposed agentic AI architecture for intelligent
+          supply-chain planning and optimization.
+        </p>
+        <span class="type">Proposed Portfolio Architecture</span>
+      </article>
+
+      <article class="project">
+        <span class="number">PROJECT 06</span>
+        <h3>Kerala Flood Relief Coordination Agent 3.0</h3>
+        <p>
+          Proposed disaster-response coordination architecture
+          featuring AI-assisted monitoring, GPS tracking,
+          emergency alerts and relief coordination.
+        </p>
+        <span class="type">Proposed Portfolio Architecture</span>
+      </article>
+
+      <article class="project">
+        <span class="number">PROJECT 07</span>
+        <h3>Physical AI & Autonomous Robotics Intelligence Platform</h3>
+        <p>
+          Proposed intelligent robotics architecture exploring
+          autonomous systems and physical AI concepts.
+        </p>
+        <span class="type">Proposed Portfolio Architecture</span>
+      </article>
+
+    </div>
+
+    <div style="margin-top:17px">
+      <a href="projects.html" class="btn primary">
+        Explore Project Portfolio →
+      </a>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+
+  <section>
+    <div class="section-heading">
+      <div>
+        <span class="kicker">06 / PROBLEM SOLVING</span>
+        <h2>Achievements</h2>
+      </div>
+    </div>
+
+    <div class="achievement-grid">
+
+      <article class="achievement">
+        <strong>500+</strong>
+        <h3>Problems Solved</h3>
+        <p>
+          Coding and algorithmic problem-solving practice.
+        </p>
+      </article>
+
+      <article class="achievement">
+        <strong>Gold</strong>
+        <h3>HackerRank Badges</h3>
+        <p>
+          Gold badges in Python, SQL and Problem Solving.
+        </p>
+      </article>
+
+      <article class="achievement">
+        <strong>3</strong>
+        <h3>Core Coding Areas</h3>
+        <p>
+          Python, SQL and Data Structures & Algorithms.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+
+  <section>
+    <div class="section-heading">
+      <div>
+        <span class="kicker">07 / PROFESSIONAL LEARNING</span>
+        <h2>Certifications</h2>
+      </div>
+    </div>
+
+    <div class="certificate-list">
+
+      <article class="certificate">
+        <div class="icon">🏅</div>
+        <div>
+          <h3>Python (Basic) Certificate</h3>
+          <p>HackerRank</p>
+        </div>
+      </article>
+
+      <article class="certificate">
+        <div class="icon">🏅</div>
+        <div>
+          <h3>Problem Solving (Basic) Certificate</h3>
+          <p>HackerRank</p>
+        </div>
+      </article>
+
+      <article class="certificate">
+        <div class="icon">🏅</div>
+        <div>
+          <h3>SQL (Basic) Certificate</h3>
+          <p>HackerRank</p>
+        </div>
+      </article>
+
+      <article class="certificate">
+        <div class="icon">🏅</div>
+        <div>
+          <h3>SQL (Intermediate) Certificate</h3>
+          <p>HackerRank</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- PROFESSIONAL SKILLS -->
+
+  <section>
+    <div class="section-heading">
+      <div>
+        <span class="kicker">08 / WORKPLACE READINESS</span>
+        <h2>Professional Skills</h2>
+      </div>
+    </div>
+
+    <div class="interests">
+      <span>Analytical Thinking</span>
+      <span>Problem Solving</span>
+      <span>Communication</span>
+      <span>Team Collaboration</span>
+      <span>Adaptability</span>
+      <span>Time Management</span>
+      <span>Technical Documentation</span>
+      <span>Continuous Learning</span>
+      <span>Logical Reasoning</span>
+      <span>Critical Thinking</span>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+
+  <section class="contact">
+    <h2>Let's Build Something Intelligent.</h2>
+    <p>
+      Open to suitable entry-level engineering opportunities,
+      technical challenges and collaborative development.
+    </p>
+
+    <div class="contact-links">
+      <a href="mailto:pa.mohammedhamil89@gmail.com">Email ↗</a>
+      <a href="tel:+918848108656">Phone ↗</a>
+      <a href="https://github.com/pa-mohammed-hamil"
+        target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a href="https://pa-mohammed-hamil.vercel.app"
+        target="_blank" rel="noopener noreferrer">Portfolio ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="container">
+  <strong>HAMIL<span style="color:#22d3ee">.AI</span></strong>
+  <p>© 2026 P A Mohammed Hamil · Kerala, India</p>
+  <p>Designed for professional presentation.</p>
+</footer>
+
+<script>
+/* MOBILE NAVIGATION */
+
+const menuBtn = document.getElementById('menuBtn');
+const navigation = document.getElementById('navigation');
+
+menuBtn.addEventListener('click', () => {
+  const isOpen = navigation.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', String(isOpen));
+  menuBtn.textContent = isOpen ? '✕ Close' : '☰ Menu';
+});
+
+navigation.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navigation.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.textContent = '☰ Menu';
+  });
+});
+</script>
+
+</body>
+</html>

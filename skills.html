@@ -1,0 +1,1520 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="Technical expertise of P A Mohammed Hamil — Full Stack, AI/ML, GenAI, Agentic AI, Software Engineering, Cloud, DevOps and Data Engineering.">
+<title>Technical Skills | HAMIL.AI</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#080d18;
+  --surface:#101a2c;
+  --surface2:#14213a;
+  --border:rgba(148,170,210,.15);
+  --blue:#60a5fa;
+  --cyan:#22d3ee;
+  --purple:#a78bfa;
+  --green:#4ade80;
+  --text:#f1f5ff;
+  --muted:#94a3b8;
+  --gradient:linear-gradient(120deg,#60a5fa,#22d3ee,#a78bfa);
+  --font:'Inter',Arial,sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth}
+
+body{
+  background:
+    radial-gradient(ellipse at 10% 0%,rgba(37,99,235,.13),transparent 38%),
+    radial-gradient(ellipse at 90% 25%,rgba(124,58,237,.10),transparent 35%),
+    var(--bg);
+  color:var(--text);
+  font-family:var(--font);
+  line-height:1.6;
+}
+
+a{color:inherit;text-decoration:none}
+
+button,input{font:inherit}
+
+button{cursor:pointer}
+
+::selection{background:#2563eb;color:white}
+
+.container{
+  width:min(1280px,92%);
+  margin:auto;
+}
+
+/* NAVIGATION */
+
+header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(8,13,24,.88);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--border);
+}
+
+.navbar{
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.brand{
+  font-size:21px;
+  font-weight:900;
+  letter-spacing:-1px;
+}
+
+.brand span{color:var(--cyan)}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:23px;
+}
+
+.nav-links a{
+  color:var(--muted);
+  font-size:13px;
+  transition:.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+  color:var(--cyan);
+}
+
+.menu-btn{
+  display:none;
+  background:var(--surface);
+  border:1px solid var(--border);
+  color:white;
+  padding:9px 13px;
+  border-radius:8px;
+}
+
+/* HERO */
+
+.hero{
+  padding:95px 0 55px;
+  text-align:center;
+}
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  padding:8px 15px;
+  border:1px solid rgba(96,165,250,.3);
+  background:rgba(37,99,235,.09);
+  color:var(--cyan);
+  border-radius:30px;
+  font-size:11px;
+  font-family:'DM Mono',monospace;
+  letter-spacing:1.2px;
+  text-transform:uppercase;
+}
+
+.pulse{
+  width:7px;
+  height:7px;
+  background:var(--green);
+  border-radius:50%;
+  box-shadow:0 0 12px var(--green);
+}
+
+.hero h1{
+  margin:28px auto 18px;
+  max-width:950px;
+  font-size:clamp(42px,7vw,82px);
+  font-weight:900;
+  letter-spacing:-5px;
+  line-height:1.08;
+}
+
+.gradient-text{
+  background:var(--gradient);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+
+.hero p{
+  max-width:750px;
+  margin:auto;
+  color:var(--muted);
+  font-size:16px;
+}
+
+.hero-actions{
+  margin-top:30px;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:12px 21px;
+  border-radius:9px;
+  border:1px solid var(--border);
+  background:var(--surface);
+  color:var(--text);
+  font-size:13px;
+  font-weight:700;
+  transition:.2s;
+}
+
+.btn.primary{
+  background:linear-gradient(110deg,#2563eb,#0891b2);
+  border:0;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  border-color:var(--blue);
+}
+
+/* STATS */
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin:25px 0 65px;
+}
+
+.stat{
+  text-align:center;
+  padding:23px 12px;
+  background:linear-gradient(145deg,rgba(20,33,58,.85),rgba(16,26,44,.7));
+  border:1px solid var(--border);
+  border-radius:13px;
+}
+
+.stat strong{
+  display:block;
+  font-size:29px;
+  font-weight:900;
+  color:var(--cyan);
+}
+
+.stat span{
+  color:var(--muted);
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+/* SECTION */
+
+.section-heading{
+  margin:65px 0 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:20px;
+}
+
+.section-heading h2{
+  font-size:clamp(25px,4vw,37px);
+  letter-spacing:-1.5px;
+}
+
+.section-heading p{
+  color:var(--muted);
+  font-size:13px;
+}
+
+.kicker{
+  display:block;
+  color:var(--cyan);
+  font:11px 'DM Mono',monospace;
+  letter-spacing:2px;
+  margin-bottom:8px;
+}
+
+/* ROLE SPECIALIZATIONS */
+
+.roles{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+}
+
+.role{
+  padding:22px;
+  min-height:160px;
+  border:1px solid var(--border);
+  border-radius:13px;
+  background:linear-gradient(145deg,#14213a,#0e1728);
+  transition:.25s;
+}
+
+.role:hover{
+  transform:translateY(-4px);
+  border-color:var(--blue);
+}
+
+.role-icon{
+  font-size:25px;
+  margin-bottom:12px;
+}
+
+.role h3{
+  font-size:15px;
+  margin-bottom:7px;
+}
+
+.role p{
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* SEARCH AND FILTER */
+
+.tools{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  align-items:center;
+  margin:28px 0 18px;
+}
+
+.search-wrap{
+  flex:1;
+  min-width:220px;
+  position:relative;
+}
+
+.search-wrap input{
+  width:100%;
+  padding:14px 17px;
+  border-radius:9px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  color:white;
+  outline:none;
+}
+
+.search-wrap input:focus{
+  border-color:var(--blue);
+}
+
+.filter{
+  padding:12px 15px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:9px;
+  color:white;
+  outline:none;
+}
+
+.filter option{
+  background:var(--surface);
+}
+
+.result-count{
+  color:var(--muted);
+  font-size:12px;
+  margin-bottom:17px;
+}
+
+/* SKILL GRID */
+
+.skill-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:17px;
+}
+
+.skill-card{
+  position:relative;
+  padding:23px;
+  background:linear-gradient(145deg,rgba(20,33,58,.95),rgba(12,21,37,.95));
+  border:1px solid var(--border);
+  border-radius:14px;
+  overflow:hidden;
+  transition:.25s;
+}
+
+.skill-card::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:2px;
+  background:var(--gradient);
+  opacity:.65;
+}
+
+.skill-card:hover{
+  border-color:rgba(96,165,250,.55);
+  transform:translateY(-3px);
+}
+
+.card-top{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  margin-bottom:15px;
+}
+
+.card-icon{
+  display:grid;
+  place-items:center;
+  width:43px;
+  height:43px;
+  background:rgba(96,165,250,.12);
+  border:1px solid rgba(96,165,250,.18);
+  border-radius:11px;
+  font-size:21px;
+  flex-shrink:0;
+}
+
+.card-top h3{
+  font-size:16px;
+  letter-spacing:-.4px;
+}
+
+.card-top small{
+  color:var(--muted);
+  display:block;
+  font-size:10px;
+  margin-top:3px;
+}
+
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+}
+
+.skills span{
+  display:inline-block;
+  padding:6px 10px;
+  background:rgba(148,163,184,.07);
+  border:1px solid rgba(148,163,184,.14);
+  color:#d5e1f4;
+  border-radius:6px;
+  font-size:11px;
+  transition:.2s;
+}
+
+.skills span:hover{
+  border-color:var(--cyan);
+  color:var(--cyan);
+}
+
+.card-description{
+  margin-top:15px;
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.7;
+}
+
+.skill-card[hidden]{
+  display:none;
+}
+
+/* DEVELOPMENT PHILOSOPHY */
+
+.principles{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+  margin-top:20px;
+}
+
+.principle{
+  padding:22px;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:rgba(16,26,44,.8);
+}
+
+.principle h3{
+  font-size:14px;
+  margin-bottom:8px;
+}
+
+.principle p{
+  font-size:12px;
+  color:var(--muted);
+}
+
+/* SKILL LEVEL DISCLOSURE */
+
+.disclosure{
+  margin:50px 0;
+  padding:25px;
+  background:rgba(37,99,235,.07);
+  border:1px solid rgba(96,165,250,.22);
+  border-radius:13px;
+}
+
+.disclosure h3{
+  font-size:17px;
+  margin-bottom:9px;
+}
+
+.disclosure p{
+  font-size:13px;
+  color:var(--muted);
+  line-height:1.8;
+}
+
+/* FOOTER */
+
+footer{
+  margin-top:70px;
+  border-top:1px solid var(--border);
+  padding:30px 0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+footer strong{
+  font-size:17px;
+}
+
+footer p{
+  font-size:12px;
+  color:var(--muted);
+}
+
+footer a{
+  color:var(--cyan);
+  font-size:12px;
+}
+
+/* ANIMATION */
+
+@media(prefers-reduced-motion:no-preference){
+  .hero{
+    animation:fade .65s ease both;
+  }
+
+  @keyframes fade{
+    from{opacity:0;transform:translateY(15px)}
+    to{opacity:1;transform:translateY(0)}
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+  .skill-grid{grid-template-columns:repeat(2,1fr)}
+  .roles{grid-template-columns:repeat(2,1fr)}
+}
+
+@media(max-width:700px){
+  .menu-btn{display:block}
+
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:76px;
+    left:0;
+    width:100%;
+    padding:20px 5%;
+    background:#0c1424;
+    border-bottom:1px solid var(--border);
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .nav-links.open{display:flex}
+
+  .hero{padding-top:65px}
+
+  .hero h1{
+    letter-spacing:-2.5px;
+  }
+
+  .stats{
+    grid-template-columns:repeat(2,1fr);
+    margin-bottom:35px;
+  }
+
+  .skill-grid{grid-template-columns:1fr}
+  .roles{grid-template-columns:repeat(2,1fr)}
+  .principles{grid-template-columns:1fr}
+  .section-heading{align-items:flex-start;flex-direction:column}
+}
+
+@media(max-width:400px){
+  .roles{grid-template-columns:1fr}
+  .stat strong{font-size:24px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container navbar">
+    <a href="index.html" class="brand">HAMIL<span>.AI</span></a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-expanded="false" aria-controls="navigation">
+      ☰ Menu
+    </button>
+
+    <nav class="nav-links" id="navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html" class="active">Skills</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="certificates.html">Certificates</a>
+      <a href="resume.html">Résumé</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="eyebrow">
+      <span class="pulse"></span>
+      TECHNICAL EXPERTISE & ENGINEERING
+    </div>
+
+    <h1>
+      Engineering Skills.<br>
+      <span class="gradient-text">Intelligent Solutions.</span>
+    </h1>
+
+    <p>
+      Exploring the intersection of Software Engineering, Full-Stack
+      Development, Artificial Intelligence, Machine Learning, Agentic AI,
+      Cloud Computing and modern technology. Building strong engineering
+      foundations with a continuous-learning mindset.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#technical-skills" class="btn primary">
+        Explore Technical Skills →
+      </a>
+      <a href="projects.html" class="btn">
+        Explore Projects ↗
+      </a>
+      <a href="resume.html" class="btn">
+        View Résumé
+      </a>
+    </div>
+
+  </section>
+
+  <!-- STATS -->
+
+  <section class="stats" aria-label="Expertise areas">
+
+    <div class="stat">
+      <strong>15+</strong>
+      <span>Skill Domains</span>
+    </div>
+
+    <div class="stat">
+      <strong>AI + SWE</strong>
+      <span>Core Interests</span>
+    </div>
+
+    <div class="stat">
+      <strong>500+</strong>
+      <span>Problems Solved</span>
+    </div>
+
+    <div class="stat">
+      <strong>Continuous</strong>
+      <span>Learning</span>
+    </div>
+
+  </section>
+
+  <!-- ROLE SPECIALIZATIONS -->
+
+  <section>
+
+    <div class="section-heading">
+      <div>
+        <span class="kicker">CAREER ALIGNMENT</span>
+        <h2>Engineering Specializations</h2>
+      </div>
+      <p>Technology domains and career interests</p>
+    </div>
+
+    <div class="roles">
+
+      <article class="role">
+        <div class="role-icon">💻</div>
+        <h3>Software Development</h3>
+        <p>SDE · Full-Stack · Backend · Frontend · FDE</p>
+      </article>
+
+      <article class="role">
+        <div class="role-icon">🤖</div>
+        <h3>Artificial Intelligence</h3>
+        <p>AI Engineering · ML · GenAI · LLMs · Agentic AI</p>
+      </article>
+
+      <article class="role">
+        <div class="role-icon">☁️</div>
+        <h3>Cloud & Platform Engineering</h3>
+        <p>Cloud · DevOps · MLOps · LLMOps · SRE fundamentals</p>
+      </article>
+
+      <article class="role">
+        <div class="role-icon">📊</div>
+        <h3>Data Engineering</h3>
+        <p>Data Pipelines · Analytics · SQL · ETL · Big Data</p>
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- SEARCHABLE SKILLS -->
+
+  <section id="technical-skills">
+
+    <div class="section-heading">
+      <div>
+        <span class="kicker">TECHNOLOGY STACK</span>
+        <h2>Technical Skills & Technologies</h2>
+      </div>
+    </div>
+
+    <div class="tools">
+
+      <div class="search-wrap">
+        <input
+          type="search"
+          id="skillSearch"
+          placeholder="Search Python, React, RAG, AWS, SQL..."
+          aria-label="Search technical skills"
+        >
+      </div>
+
+      <select class="filter" id="categoryFilter"
+        aria-label="Filter skill category">
+        <option value="all">All Categories</option>
+        <option value="software">Software Engineering</option>
+        <option value="frontend">Frontend</option>
+        <option value="backend">Backend</option>
+        <option value="mobile">Mobile</option>
+        <option value="ai">AI & Machine Learning</option>
+        <option value="genai">Generative AI</option>
+        <option value="agent">Agentic AI</option>
+        <option value="data">Data Engineering</option>
+        <option value="cloud">Cloud & DevOps</option>
+        <option value="security">Security</option>
+      </select>
+
+    </div>
+
+    <div class="result-count" id="resultCount" aria-live="polite">
+      Showing all technical skill categories
+    </div>
+
+    <div class="skill-grid" id="skillGrid">
+
+      <!-- 01 PROGRAMMING -->
+
+      <article class="skill-card" data-category="software">
+        <div class="card-top">
+          <div class="card-icon">⌨️</div>
+          <div>
+            <h3>Programming & Computer Science</h3>
+            <small>FOUNDATIONAL ENGINEERING</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>Python</span>
+          <span>SQL</span>
+          <span>Java</span>
+          <span>C</span>
+          <span>C++</span>
+          <span>JavaScript</span>
+          <span>TypeScript</span>
+          <span>OOP</span>
+          <span>Data Structures</span>
+          <span>Algorithms</span>
+          <span>Problem Solving</span>
+          <span>DBMS</span>
+          <span>Operating Systems</span>
+          <span>Computer Networks</span>
+          <span>Time Complexity</span>
+          <span>Space Complexity</span>
+        </div>
+        <p class="card-description">
+          Programming fundamentals, logical problem solving,
+          algorithmic thinking and computer science foundations.
+        </p>
+      </article>
+
+      <!-- 02 SOFTWARE ENGINEERING -->
+
+      <article class="skill-card" data-category="software">
+        <div class="card-top">
+          <div class="card-icon">⚙️</div>
+          <div>
+            <h3>Software Engineering & SDE</h3>
+            <small>SOFTWARE DEVELOPMENT</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>SDLC</span>
+          <span>OOP Principles</span>
+          <span>SOLID Principles</span>
+          <span>Clean Code</span>
+          <span>Design Patterns</span>
+          <span>HLD</span>
+          <span>LLD</span>
+          <span>System Design Fundamentals</span>
+          <span>Scalability Concepts</span>
+          <span>Microservices Concepts</span>
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>Agile Fundamentals</span>
+          <span>Technical Documentation</span>
+          <span>Code Review</span>
+        </div>
+        <p class="card-description">
+          Software architecture concepts, maintainable code,
+          engineering practices and application design.
+        </p>
+      </article>
+
+      <!-- 03 FRONTEND -->
+
+      <article class="skill-card" data-category="frontend">
+        <div class="card-top">
+          <div class="card-icon">🎨</div>
+          <div>
+            <h3>Frontend Development</h3>
+            <small>WEB APPLICATIONS</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript ES6+</span>
+          <span>TypeScript</span>
+          <span>React.js</span>
+          <span>Angular</span>
+          <span>Next.js Fundamentals</span>
+          <span>Responsive Design</span>
+          <span>DOM</span>
+          <span>REST API Integration</span>
+          <span>JSON</span>
+          <span>UI/UX Fundamentals</span>
+          <span>Accessibility</span>
+          <span>Web Performance</span>
+          <span>Component Architecture</span>
+        </div>
+        <p class="card-description">
+          Responsive websites, component-driven interfaces,
+          modern JavaScript and interactive web experiences.
+        </p>
+      </article>
+
+      <!-- 04 BACKEND -->
+
+      <article class="skill-card" data-category="backend">
+        <div class="card-top">
+          <div class="card-icon">🛠️</div>
+          <div>
+            <h3>Backend Development</h3>
+            <small>SERVER-SIDE ENGINEERING</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>Python Backend</span>
+          <span>FastAPI</span>
+          <span>Flask</span>
+          <span>Node.js Fundamentals</span>
+          <span>Express.js Fundamentals</span>
+          <span>RESTful APIs</span>
+          <span>API Integration</span>
+          <span>Pydantic</span>
+          <span>Swagger</span>
+          <span>OpenAPI</span>
+          <span>Authentication</span>
+          <span>JWT Concepts</span>
+          <span>Error Handling</span>
+          <span>Logging</span>
+          <span>API Validation</span>
+          <span>WebSockets Concepts</span>
+        </div>
+        <p class="card-description">
+          API development, server-side application architecture,
+          request validation and backend integration.
+        </p>
+      </article>
+
+      <!-- 05 MOBILE -->
+
+      <article class="skill-card" data-category="mobile">
+        <div class="card-top">
+          <div class="card-icon">📱</div>
+          <div>
+            <h3>Mobile App Development</h3>
+            <small>ANDROID · IOS · CROSS PLATFORM</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>React Native</span>
+          <span>Expo</span>
+          <span>Android Development Concepts</span>
+          <span>iOS Development Concepts</span>
+          <span>Kotlin Fundamentals</span>
+          <span>Swift Fundamentals</span>
+          <span>Mobile UI/UX</span>
+          <span>Responsive Layouts</span>
+          <span>Mobile Navigation</span>
+          <span>API Integration</span>
+          <span>Push Notifications Concepts</span>
+          <span>Device Permissions</span>
+          <span>Firebase Fundamentals</span>
+          <span>Cross-Platform Development</span>
+        </div>
+        <p class="card-description">
+          Cross-platform application architecture, mobile interfaces,
+          platform fundamentals and mobile API integration.
+        </p>
+      </article>
+
+      <!-- 06 MACHINE LEARNING -->
+
+      <article class="skill-card" data-category="ai">
+        <div class="card-top">
+          <div class="card-icon">🧠</div>
+          <div>
+            <h3>Machine Learning</h3>
+            <small>AI & PREDICTIVE MODELING</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>Scikit-learn</span>
+          <span>Supervised Learning</span>
+          <span>Unsupervised Learning</span>
+          <span>Classification</span>
+          <span>Regression</span>
+          <span>Clustering</span>
+          <span>Feature Engineering</span>
+          <span>Feature Selection</span>
+          <span>Model Training</span>
+          <span>Model Evaluation</span>
+          <span>Cross Validation</span>
+          <span>Hyperparameter Tuning</span>
+          <span>Predictive Analytics</span>
+          <span>Ensemble Learning</span>
+          <span>Model Selection</span>
+        </div>
+        <p class="card-description">
+          Machine learning workflows, predictive modeling,
+          feature preparation and model evaluation fundamentals.
+        </p>
+      </article>
+
+      <!-- 07 DEEP LEARNING -->
+
+      <article class="skill-card" data-category="ai">
+        <div class="card-top">
+          <div class="card-icon">🔬</div>
+          <div>
+            <h3>Deep Learning & Computer Vision</h3>
+            <small>NEURAL NETWORKS</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>PyTorch</span>
+          <span>TensorFlow</span>
+          <span>Keras</span>
+          <span>OpenCV</span>
+          <span>YOLO</span>
+          <span>CNN</span>
+          <span>RNN</span>
+          <span>LSTM</span>
+          <span>Transformers</span>
+          <span>Object Detection</span>
+          <span>Image Classification</span>
+          <span>Image Processing</span>
+          <span>Computer Vision</span>
+          <span>Neural Networks</span>
+          <span>Transfer Learning</span>
+        </div>
+        <p class="card-description">
+          Neural network architectures, visual intelligence,
+          image processing and deep learning fundamentals.
+        </p>
+      </article>
+
+      <!-- 08 GENAI -->
+
+      <article class="skill-card" data-category="genai">
+        <div class="card-top">
+          <div class="card-icon">✨</div>
+          <div>
+            <h3>Generative AI & LLM Engineering</h3>
+            <small>LLM APPLICATION DEVELOPMENT</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>Large Language Models</span>
+          <span>Prompt Engineering</span>
+          <span>Context Engineering</span>
+          <span>LLM Integration</span>
+          <span>RAG</span>
+          <span>Advanced RAG</span>
+          <span>GraphRAG Concepts</span>
+          <span>Embeddings</span>
+          <span>Vector Search</span>
+          <span>Semantic Search</span>
+          <span>FAISS</span>
+          <span>Qdrant</span>
+          <span>pgvector</span>
+          <span>BM25</span>
+          <span>Hybrid Search</span>
+          <span>Reranking</span>
+          <span>Document Chunking</span>
+          <span>LLM Evaluation</span>
+          <span>Hallucination Reduction</span>
+        </div>
+        <p class="card-description">
+          Retrieval-augmented generation, LLM-powered applications,
+          knowledge retrieval and evaluation workflows.
+        </p>
+      </article>
+
+      <!-- 09 AGENTIC AI -->
+
+      <article class="skill-card" data-category="agent">
+        <div class="card-top">
+          <div class="card-icon">🤖</div>
+          <div>
+            <h3>Agentic AI & Multi-Agent Systems</h3>
+            <small>AUTONOMOUS AI WORKFLOWS</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>AI Agents</span>
+          <span>Agentic Workflows</span>
+          <span>LangChain</span>
+          <span>LangGraph</span>
+          <span>Model Context Protocol</span>
+          <span>MCP</span>
+          <span>Tool Calling</span>
+          <span>Function Calling</span>
+          <span>Multi-Agent Systems</span>
+          <span>Agent Orchestration</span>
+          <span>Agent Memory</span>
+          <span>Planning & Reasoning</span>
+          <span>Human-in-the-Loop</span>
+          <span>Workflow Automation</span>
+          <span>Agent Evaluation</span>
+          <span>Guardrails</span>
+        </div>
+        <p class="card-description">
+          Tool-using agents, multi-agent collaboration,
+          stateful workflows, orchestration and controlled autonomy.
+        </p>
+      </article>
+
+      <!-- 10 DATA ENGINEERING -->
+
+      <article class="skill-card" data-category="data">
+        <div class="card-top">
+          <div class="card-icon">🔄</div>
+          <div>
+            <h3>Data Engineering & Big Data</h3>
+            <small>DATA PIPELINES & INFRASTRUCTURE</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>ETL</span>
+          <span>ELT Concepts</span>
+          <span>Data Pipelines</span>
+          <span>Data Warehousing</span>
+          <span>Data Modeling</span>
+          <span>Apache Airflow Fundamentals</span>
+          <span>Apache Kafka Fundamentals</span>
+          <span>Apache Spark Concepts</span>
+          <span>PySpark Concepts</span>
+          <span>Data Cleaning</span>
+          <span>Data Validation</span>
+          <span>Data Transformation</span>
+          <span>Batch Processing</span>
+          <span>Stream Processing Concepts</span>
+          <span>Data Integration</span>
+        </div>
+        <p class="card-description">
+          Data ingestion, transformation, orchestration,
+          pipeline architecture and data quality concepts.
+        </p>
+      </article>
+
+      <!-- 11 ANALYTICS -->
+
+      <article class="skill-card" data-category="data">
+        <div class="card-top">
+          <div class="card-icon">📊</div>
+          <div>
+            <h3>Data Analytics & Business Intelligence</h3>
+            <small>DATA-DRIVEN DECISION MAKING</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>NumPy</span>
+          <span>Pandas</span>
+          <span>Matplotlib</span>
+          <span>Seaborn</span>
+          <span>Exploratory Data Analysis</span>
+          <span>EDA</span>
+          <span>Microsoft Excel</span>
+          <span>Power BI</span>
+          <span>Tableau</span>
+          <span>Looker Studio</span>
+          <span>KPI Reporting</span>
+          <span>Data Visualization</span>
+          <span>Statistical Analysis</span>
+          <span>Business Analytics</span>
+          <span>Dashboard Development</span>
+        </div>
+        <p class="card-description">
+          Data exploration, analytical reporting, visualization
+          and business intelligence fundamentals.
+        </p>
+      </article>
+
+      <!-- 12 DATABASES -->
+
+      <article class="skill-card" data-category="backend">
+        <div class="card-top">
+          <div class="card-icon">🗄️</div>
+          <div>
+            <h3>Databases & Data Management</h3>
+            <small>DATABASE ENGINEERING</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>PostgreSQL</span>
+          <span>MySQL</span>
+          <span>SQLite</span>
+          <span>MongoDB Fundamentals</span>
+          <span>Redis Fundamentals</span>
+          <span>SQLAlchemy</span>
+          <span>ORM</span>
+          <span>Joins</span>
+          <span>Subqueries</span>
+          <span>CTEs</span>
+          <span>Window Functions</span>
+          <span>Indexing</span>
+          <span>Normalization</span>
+          <span>Transactions</span>
+          <span>Query Optimization</span>
+        </div>
+        <p class="card-description">
+          Relational database design, querying, data persistence,
+          schema management and database optimization concepts.
+        </p>
+      </article>
+
+      <!-- 13 CLOUD -->
+
+      <article class="skill-card" data-category="cloud">
+        <div class="card-top">
+          <div class="card-icon">☁️</div>
+          <div>
+            <h3>Cloud Computing & Architecture</h3>
+            <small>CLOUD-NATIVE FUNDAMENTALS</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>AWS</span>
+          <span>Microsoft Azure Fundamentals</span>
+          <span>Google Cloud Fundamentals</span>
+          <span>EC2 Concepts</span>
+          <span>S3 Concepts</span>
+          <span>IAM Concepts</span>
+          <span>Cloud Storage</span>
+          <span>Cloud Networking</span>
+          <span>Serverless Concepts</span>
+          <span>Cloud Deployment</span>
+          <span>Scalability</span>
+          <span>High Availability</span>
+          <span>Distributed Systems Concepts</span>
+        </div>
+        <p class="card-description">
+          Cloud infrastructure concepts, cloud-native architecture,
+          deployment models and scalable application fundamentals.
+        </p>
+      </article>
+
+      <!-- 14 DEVOPS -->
+
+      <article class="skill-card" data-category="cloud">
+        <div class="card-top">
+          <div class="card-icon">🚀</div>
+          <div>
+            <h3>DevOps & Platform Engineering</h3>
+            <small>CI/CD & AUTOMATION</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>Linux</span>
+          <span>Shell Scripting Fundamentals</span>
+          <span>Docker</span>
+          <span>Kubernetes</span>
+          <span>Git</span>
+          <span>GitHub Actions</span>
+          <span>CI/CD</span>
+          <span>Containerization</span>
+          <span>Infrastructure Concepts</span>
+          <span>Environment Configuration</span>
+          <span>Deployment Automation</span>
+          <span>Monitoring Concepts</span>
+          <span>Logging</span>
+          <span>Cloud Deployment</span>
+        </div>
+        <p class="card-description">
+          Software delivery, containerized applications,
+          automation and modern infrastructure fundamentals.
+        </p>
+      </article>
+
+      <!-- 15 MLOPS -->
+
+      <article class="skill-card" data-category="cloud">
+        <div class="card-top">
+          <div class="card-icon">⚡</div>
+          <div>
+            <h3>MLOps & LLMOps</h3>
+            <small>AI LIFECYCLE ENGINEERING</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>MLOps</span>
+          <span>LLMOps</span>
+          <span>MLflow</span>
+          <span>Experiment Tracking</span>
+          <span>Model Versioning</span>
+          <span>Model Deployment Concepts</span>
+          <span>Model Monitoring</span>
+          <span>Data Versioning Concepts</span>
+          <span>Model Evaluation</span>
+          <span>LLM Evaluation</span>
+          <span>Prompt Versioning</span>
+          <span>AI Observability</span>
+          <span>Inference Optimization Concepts</span>
+          <span>AI Deployment Pipelines</span>
+        </div>
+        <p class="card-description">
+          Machine learning lifecycle management, model tracking,
+          evaluation, monitoring and LLM application operations.
+        </p>
+      </article>
+
+      <!-- 16 TESTING -->
+
+      <article class="skill-card" data-category="software">
+        <div class="card-top">
+          <div class="card-icon">🧪</div>
+          <div>
+            <h3>Testing & Quality Engineering</h3>
+            <small>SOFTWARE QUALITY ASSURANCE</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>pytest</span>
+          <span>unittest</span>
+          <span>Postman</span>
+          <span>Unit Testing</span>
+          <span>Integration Testing</span>
+          <span>API Testing</span>
+          <span>Functional Testing</span>
+          <span>Debugging</span>
+          <span>Test Automation Concepts</span>
+          <span>Regression Testing</span>
+          <span>Code Quality</span>
+          <span>Performance Testing Concepts</span>
+        </div>
+        <p class="card-description">
+          Application validation, testing fundamentals,
+          debugging and software quality practices.
+        </p>
+      </article>
+
+      <!-- 17 SECURITY -->
+
+      <article class="skill-card" data-category="security">
+        <div class="card-top">
+          <div class="card-icon">🔐</div>
+          <div>
+            <h3>Cybersecurity & AI Security</h3>
+            <small>APPLICATION SECURITY & GOVERNANCE</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>Secure Coding Concepts</span>
+          <span>API Security</span>
+          <span>Authentication</span>
+          <span>Authorization</span>
+          <span>Access Control</span>
+          <span>Data Privacy</span>
+          <span>Encryption Fundamentals</span>
+          <span>OWASP Fundamentals</span>
+          <span>LLM Security</span>
+          <span>Prompt Injection Awareness</span>
+          <span>AI Guardrails</span>
+          <span>Responsible AI</span>
+          <span>PII Protection Concepts</span>
+          <span>Data Leakage Prevention Concepts</span>
+          <span>AI Governance</span>
+        </div>
+        <p class="card-description">
+          Secure application design, privacy-aware AI systems,
+          security controls and responsible AI fundamentals.
+        </p>
+      </article>
+
+      <!-- 18 AI TOOLS -->
+
+      <article class="skill-card" data-category="ai">
+        <div class="card-top">
+          <div class="card-icon">🧰</div>
+          <div>
+            <h3>AI Tools & Developer Productivity</h3>
+            <small>AI-ASSISTED ENGINEERING</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>ChatGPT</span>
+          <span>GitHub Copilot</span>
+          <span>Cursor</span>
+          <span>Google Gemini</span>
+          <span>AI-Assisted Coding</span>
+          <span>AI Debugging</span>
+          <span>Code Generation</span>
+          <span>Technical Research</span>
+          <span>Documentation</span>
+          <span>Developer Productivity</span>
+        </div>
+        <p class="card-description">
+          AI-assisted development, coding workflows,
+          technical research and developer productivity.
+        </p>
+      </article>
+
+      <!-- 19 PROFESSIONAL -->
+
+      <article class="skill-card" data-category="software">
+        <div class="card-top">
+          <div class="card-icon">🤝</div>
+          <div>
+            <h3>Professional & Engineering Skills</h3>
+            <small>WORKPLACE READINESS</small>
+          </div>
+        </div>
+        <div class="skills">
+          <span>Analytical Thinking</span>
+          <span>Problem Solving</span>
+          <span>Logical Reasoning</span>
+          <span>Communication</span>
+          <span>Team Collaboration</span>
+          <span>Adaptability</span>
+          <span>Time Management</span>
+          <span>Self Learning</span>
+          <span>Technical Writing</span>
+          <span>Documentation</span>
+          <span>Critical Thinking</span>
+          <span>Continuous Improvement</span>
+          <span>Attention to Detail</span>
+        </div>
+        <p class="card-description">
+          Engineering mindset, communication, collaboration,
+          ownership and continuous professional development.
+        </p>
+      </article>
+
+    </div>
+
+    <p id="noResults" hidden
+      style="text-align:center;padding:35px;color:#94a3b8">
+      No matching skills found. Try another search.
+    </p>
+
+  </section>
+
+  <!-- ENGINEERING APPROACH -->
+
+  <section>
+
+    <div class="section-heading">
+      <div>
+        <span class="kicker">ENGINEERING MINDSET</span>
+        <h2>Beyond Technologies</h2>
+      </div>
+    </div>
+
+    <div class="principles">
+
+      <article class="principle">
+        <h3>01 · Problem-First Thinking</h3>
+        <p>
+          Understanding real-world problems, breaking down complex
+          requirements and exploring practical engineering solutions.
+        </p>
+      </article>
+
+      <article class="principle">
+        <h3>02 · Full-Stack Perspective</h3>
+        <p>
+          Connecting frontend experiences, backend services,
+          databases, APIs and intelligent application capabilities.
+        </p>
+      </article>
+
+      <article class="principle">
+        <h3>03 · Continuous Learning</h3>
+        <p>
+          Exploring modern technologies, strengthening fundamentals
+          and continuously improving engineering capabilities.
+        </p>
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- TRANSPARENCY -->
+
+  <section class="disclosure">
+    <h3>Technical Learning & Experience Transparency</h3>
+    <p>
+      I am an entry-level technology professional and BCA graduate
+      focused on building strong foundations across software engineering,
+      AI/ML, Generative AI, Agentic AI, data engineering and cloud
+      technologies. My technical exposure varies by technology:
+      some areas are supported by practical coding and problem-solving,
+      while others represent ongoing learning, conceptual understanding
+      and proposed portfolio architectures. Technologies listed here
+      should not be interpreted as evidence of professional production
+      deployment or commercial work experience.
+    </p>
+  </section>
+
+</main>
+
+<footer class="container">
+  <strong>HAMIL<span style="color:#22d3ee">.AI</span></strong>
+  <p>Engineering the future, one solution at a time.</p>
+  <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">
+    Back to top ↑
+  </a>
+</footer>
+
+<script>
+/* MOBILE NAVIGATION */
+
+const menuBtn = document.getElementById('menuBtn');
+const navigation = document.getElementById('navigation');
+
+menuBtn.addEventListener('click', () => {
+  const open = navigation.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', String(open));
+  menuBtn.textContent = open ? '✕ Close' : '☰ Menu';
+});
+
+navigation.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    navigation.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    menuBtn.textContent = '☰ Menu';
+  });
+});
+
+/* LIVE SKILL SEARCH AND FILTER */
+
+const search = document.getElementById('skillSearch');
+const category = document.getElementById('categoryFilter');
+const cards = [...document.querySelectorAll('.skill-card')];
+const count = document.getElementById('resultCount');
+const noResults = document.getElementById('noResults');
+
+function filterSkills() {
+
+  const query = search.value.trim().toLowerCase();
+  const selected = category.value;
+
+  let visible = 0;
+
+  cards.forEach(card => {
+
+    const matchesSearch =
+      card.textContent.toLowerCase().includes(query);
+
+    const matchesCategory =
+      selected === 'all' ||
+      card.dataset.category === selected;
+
+    const show = matchesSearch && matchesCategory;
+
+    card.hidden = !show;
+
+    if(show) visible++;
+
+  });
+
+  count.textContent =
+    `Showing ${visible} of ${cards.length} technical skill categories`;
+
+  noResults.hidden = visible !== 0;
+}
+
+search.addEventListener('input', filterSkills);
+category.addEventListener('change', filterSkills);
+
+/* RESET FILTERS WITH ESCAPE */
+
+search.addEventListener('keydown', event => {
+  if(event.key === 'Escape') {
+    search.value = '';
+    category.value = 'all';
+    filterSkills();
+  }
+});
+
+filterSkills();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1549 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="About P A Mohammed Hamil — BCA graduate, aspiring AI/ML and Generative AI engineer interested in Agentic AI, software engineering and intelligent systems.">
+  <title>About Me | HAMIL.AI — Mohammed Hamil</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0c1423;
+      --surface2: #111e31;
+      --border: rgba(148,163,184,.15);
+      --text: #edf5ff;
+      --muted: #91a2ba;
+      --blue: #4f8cff;
+      --cyan: #35d7f5;
+      --purple: #a78bfa;
+      --green: #54dfb1;
+      --gradient: linear-gradient(120deg,#4f8cff,#35d7f5,#a78bfa);
+      --font: "Inter",sans-serif;
+      --mono: "DM Mono",monospace;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse at 10% 5%,rgba(42,105,210,.15),transparent 34%),
+        radial-gradient(ellipse at 90% 35%,rgba(125,78,205,.12),transparent 35%),
+        var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1140px,calc(100% - 44px));
+      margin: auto;
+    }
+
+    /* BACKGROUND */
+
+    .ambient {
+      position: fixed;
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      filter: blur(110px);
+      opacity: .12;
+      z-index: -1;
+      pointer-events: none;
+      animation: ambientFloat 12s ease-in-out infinite alternate;
+    }
+
+    .ambient.one {
+      background: #287cff;
+      left: -170px;
+      top: 20%;
+    }
+
+    .ambient.two {
+      background: #9454ed;
+      right: -170px;
+      top: 60%;
+      animation-delay: -5s;
+    }
+
+    @keyframes ambientFloat {
+      to {
+        transform: translate(65px,45px) scale(1.2);
+      }
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7,11,20,.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      align-items: center;
+      gap: 21px;
+    }
+
+    .nav-links a {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--muted);
+      transition: .2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--cyan);
+    }
+
+    .nav-links a.active {
+      border-bottom: 2px solid var(--cyan);
+      padding-bottom: 7px;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      color: white;
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 105px 0 90px;
+      perspective: 1200px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 14px;
+      border: 1px solid rgba(53,215,245,.23);
+      background: rgba(53,215,245,.06);
+      border-radius: 30px;
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 1.7px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--green);
+      border-radius: 50%;
+      box-shadow: 0 0 12px var(--green);
+    }
+
+    .hero h1 {
+      font-size: clamp(43px,6.5vw,73px);
+      font-weight: 900;
+      letter-spacing: -4px;
+      line-height: 1.08;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      background-size: 200% auto;
+      color: transparent;
+      background-clip: text;
+      -webkit-background-clip: text;
+      animation: gradientFlow 5s linear infinite;
+    }
+
+    @keyframes gradientFlow {
+      to {
+        background-position: 200% center;
+      }
+    }
+
+    .hero-description {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 24px;
+      line-height: 2;
+      max-width: 630px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 29px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 19px;
+      border-radius: 9px;
+      font-size: 11px;
+      font-weight: 800;
+      transition: .25s;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      color: #06101c;
+      background: var(--gradient);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(53,160,245,.2);
+    }
+
+    .btn-outline {
+      color: var(--text);
+      border-color: var(--border);
+      background: rgba(255,255,255,.02);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+
+    /* 3D PROFILE CARD */
+
+    .profile-stage {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      perspective: 1200px;
+    }
+
+    .profile-card {
+      width: 100%;
+      max-width: 365px;
+      padding: 25px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 23px;
+      border: 1px solid rgba(104,163,235,.25);
+      background: linear-gradient(145deg,rgba(20,39,65,.95),rgba(9,16,30,.97));
+      transform-style: preserve-3d;
+      transition: transform .2s ease, box-shadow .3s;
+      box-shadow: 0 25px 70px rgba(0,0,0,.25);
+      animation: cardFloat 6s ease-in-out infinite;
+    }
+
+    @keyframes cardFloat {
+      0%,100% {
+        transform: translateY(0) rotateY(-4deg);
+      }
+      50% {
+        transform: translateY(-10px) rotateY(4deg);
+      }
+    }
+
+    .profile-card::before {
+      content: "";
+      position: absolute;
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      right: -120px;
+      top: -130px;
+      background: rgba(53,215,245,.14);
+      filter: blur(20px);
+    }
+
+    .profile-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .profile-label {
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: 2px;
+    }
+
+    .profile-status {
+      color: var(--green);
+      font-size: 9px;
+      font-family: var(--mono);
+    }
+
+    .avatar-wrap {
+      display: grid;
+      place-items: center;
+      margin: 32px auto 22px;
+      position: relative;
+      transform: translateZ(35px);
+    }
+
+    .avatar-ring {
+      width: 142px;
+      height: 142px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: conic-gradient(from 0deg,#4f8cff,#35d7f5,#a78bfa,#4f8cff);
+      padding: 3px;
+      box-shadow: 0 0 40px rgba(53,160,245,.18);
+      animation: ringRotate 9s linear infinite;
+    }
+
+    @keyframes ringRotate {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: linear-gradient(145deg,#183454,#10182b);
+      color: white;
+      font-size: 42px;
+      font-weight: 900;
+      letter-spacing: -3px;
+    }
+
+    .profile-card h2 {
+      text-align: center;
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: -.8px;
+      position: relative;
+      z-index: 2;
+      transform: translateZ(25px);
+    }
+
+    .profile-role {
+      text-align: center;
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: 1px;
+      margin-top: 8px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .profile-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 24px 0;
+    }
+
+    .profile-meta {
+      display: grid;
+      gap: 12px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 10px;
+    }
+
+    .meta-row span:first-child {
+      color: var(--muted);
+    }
+
+    .meta-row span:last-child {
+      color: #d9e9fc;
+      text-align: right;
+    }
+
+    /* SECTION SHARED */
+
+    .section {
+      padding: 78px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 32px;
+    }
+
+    .section-label {
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 2px;
+      margin-bottom: 9px;
+      text-transform: uppercase;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(28px,4vw,40px);
+      font-weight: 900;
+      letter-spacing: -1.7px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 10px;
+      max-width: 680px;
+    }
+
+    /* INTRODUCTION */
+
+    .intro-section {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      background: rgba(11,18,31,.5);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 35px;
+      align-items: start;
+    }
+
+    .intro-copy p {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 2.1;
+      margin-bottom: 16px;
+    }
+
+    .intro-copy strong {
+      color: #dcecff;
+      font-weight: 700;
+    }
+
+    .focus-panel {
+      padding: 24px;
+      background: linear-gradient(145deg,#13243a,#0c1423);
+      border: 1px solid var(--border);
+      border-radius: 17px;
+    }
+
+    .focus-panel h3 {
+      font-size: 15px;
+      margin-bottom: 18px;
+    }
+
+    .focus-list {
+      display: grid;
+      gap: 13px;
+    }
+
+    .focus-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #c6d7ed;
+      font-size: 11px;
+    }
+
+    .focus-icon {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      background: rgba(79,140,255,.12);
+      border-radius: 9px;
+    }
+
+    /* INTEREST CARDS */
+
+    .interest-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 16px;
+    }
+
+    .interest-card {
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: linear-gradient(145deg,rgba(17,30,49,.95),rgba(9,15,27,.95));
+      transition: .3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .interest-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(53,215,245,.4);
+      box-shadow: 0 16px 40px rgba(0,0,0,.18);
+    }
+
+    .interest-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      background: rgba(79,140,255,.12);
+      border: 1px solid rgba(79,140,255,.18);
+      border-radius: 13px;
+      font-size: 22px;
+      margin-bottom: 17px;
+    }
+
+    .interest-card h3 {
+      font-size: 14px;
+      margin-bottom: 9px;
+    }
+
+    .interest-card p {
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.9;
+    }
+
+    /* EDUCATION */
+
+    .education-section {
+      background: rgba(11,18,31,.48);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .education-card {
+      position: relative;
+      padding: 28px;
+      border-radius: 17px;
+      border: 1px solid rgba(53,215,245,.22);
+      background: linear-gradient(120deg,rgba(18,43,69,.8),rgba(12,19,34,.95));
+      display: grid;
+      grid-template-columns: 65px 1fr auto;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .education-icon {
+      width: 60px;
+      height: 60px;
+      display: grid;
+      place-items: center;
+      background: rgba(53,215,245,.1);
+      border: 1px solid rgba(53,215,245,.2);
+      border-radius: 15px;
+      font-size: 28px;
+    }
+
+    .education-details h3 {
+      font-size: 17px;
+      margin-bottom: 5px;
+    }
+
+    .education-details p {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .education-year {
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 10px;
+      white-space: nowrap;
+    }
+
+    /* VALUES */
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 13px;
+    }
+
+    .value-card {
+      text-align: center;
+      padding: 23px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      transition: .25s;
+    }
+
+    .value-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(167,139,250,.4);
+    }
+
+    .value-card span {
+      display: block;
+      font-size: 25px;
+      margin-bottom: 12px;
+    }
+
+    .value-card h3 {
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+
+    .value-card p {
+      color: var(--muted);
+      font-size: 9px;
+      line-height: 1.8;
+    }
+
+    /* ACHIEVEMENTS */
+
+    .achievement-panel {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 15px;
+    }
+
+    .achievement-item {
+      padding: 23px;
+      background: linear-gradient(145deg,#12233a,#0b1422);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+    }
+
+    .achievement-number {
+      font-size: 35px;
+      font-weight: 900;
+      letter-spacing: -2px;
+      background: var(--gradient);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .achievement-item h3 {
+      font-size: 12px;
+      margin-top: 5px;
+    }
+
+    .achievement-item p {
+      color: var(--muted);
+      font-size: 10px;
+      margin-top: 7px;
+    }
+
+    /* CTA */
+
+    .cta-section {
+      padding: 30px 0 90px;
+    }
+
+    .cta-card {
+      padding: 48px;
+      border: 1px solid rgba(79,140,255,.3);
+      border-radius: 21px;
+      background:
+        radial-gradient(circle at 85% 10%,rgba(167,139,250,.2),transparent 35%),
+        linear-gradient(115deg,#102949,#111a33 60%,#17132e);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-content {
+      position: relative;
+      z-index: 2;
+      max-width: 690px;
+    }
+
+    .cta-card h2 {
+      font-size: clamp(28px,4vw,42px);
+      font-weight: 900;
+      line-height: 1.2;
+      letter-spacing: -1.5px;
+    }
+
+    .cta-card p {
+      color: #a9bfd8;
+      font-size: 11px;
+      margin-top: 14px;
+      line-height: 1.9;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 25px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .footer-inner p,
+    .footer-links a {
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a:hover {
+      color: var(--cyan);
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:950px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        padding: 23px;
+        background: #0b1322;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr .8fr;
+        gap: 25px;
+      }
+
+      .interest-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+
+      .values-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+
+    @media(max-width:700px) {
+      .container {
+        width: calc(100% - 30px);
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .hero-grid,
+      .intro-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        letter-spacing: -2.5px;
+      }
+
+      .profile-stage {
+        margin-top: 20px;
+      }
+
+      .profile-card {
+        max-width: 390px;
+      }
+
+      .interest-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .education-card {
+        grid-template-columns: 55px 1fr;
+      }
+
+      .education-icon {
+        width: 52px;
+        height: 52px;
+      }
+
+      .education-year {
+        grid-column: 2;
+      }
+
+      .achievement-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-card {
+        padding: 30px;
+      }
+
+      .footer-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .footer-links {
+        justify-content: center;
+      }
+    }
+
+    @media(max-width:390px) {
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="ambient one"></div>
+  <div class="ambient two"></div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo">HAMIL<span>.</span>AI</a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact ↗</a></li>
+      </ul>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            About Me · Professional Profile
+          </div>
+
+          <h1>
+            Hello, I'm
+            <span class="gradient-text">Mohammed Hamil.</span>
+          </h1>
+
+          <p class="hero-description">
+            A BCA graduate with a strong interest in Artificial Intelligence,
+            Machine Learning, Generative AI, Agentic AI and Software Engineering.
+            I enjoy exploring technology, solving programming challenges
+            and designing intelligent solutions to real-world problems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">
+              Explore My Projects →
+            </a>
+
+            <a href="resume.html" class="btn btn-outline">
+              View Resume ↗
+            </a>
+          </div>
+
+        </div>
+
+        <!-- 3D PROFILE CARD -->
+        <div class="profile-stage">
+
+          <div class="profile-card" id="profileCard">
+
+            <div class="profile-top">
+              <span class="profile-label">HAMIL.AI / PROFILE</span>
+              <span class="profile-status">● AVAILABLE</span>
+            </div>
+
+            <div class="avatar-wrap">
+              <div class="avatar-ring">
+                <div class="avatar">MH</div>
+              </div>
+            </div>
+
+            <h2>P A Mohammed Hamil</h2>
+
+            <p class="profile-role">
+              ASPIRING AI / ML & GENAI ENGINEER
+            </p>
+
+            <div class="profile-divider"></div>
+
+            <div class="profile-meta">
+
+              <div class="meta-row">
+                <span>Education</span>
+                <span>BCA Graduate</span>
+              </div>
+
+              <div class="meta-row">
+                <span>University</span>
+                <span>University of Calicut</span>
+              </div>
+
+              <div class="meta-row">
+                <span>Location</span>
+                <span>Kerala, India</span>
+              </div>
+
+              <div class="meta-row">
+                <span>Experience</span>
+                <span>Entry-Level / Fresher</span>
+              </div>
+
+              <div class="meta-row">
+                <span>Availability</span>
+                <span>Immediate Joining</span>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="section intro-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">// 01 — My Introduction</div>
+          <h2>Who <span class="gradient-text">I Am.</span></h2>
+          <p>
+            My background, interests and the direction I want to take
+            in technology.
+          </p>
+        </div>
+
+        <div class="intro-grid">
+
+          <div class="intro-copy">
+
+            <p>
+              I'm <strong>P A Mohammed Hamil</strong>, a Bachelor of Computer
+              Applications graduate from the <strong>University of Calicut</strong>.
+              My academic background introduced me to computer applications,
+              programming and the foundations of software development.
+            </p>
+
+            <p>
+              My primary interests are in <strong>Artificial Intelligence,
+              Machine Learning, Generative AI, Agentic AI and backend
+              engineering</strong>. I am particularly interested in how
+              intelligent systems can understand information, reason over
+              data, automate workflows and support better decisions.
+            </p>
+
+            <p>
+              I enjoy strengthening my programming foundation through
+              Python, SQL, Data Structures and Algorithms, and consistent
+              problem-solving practice. I have solved <strong>500+ coding
+              problems</strong> and earned HackerRank Gold badges in Python,
+              SQL and Problem Solving.
+            </p>
+
+            <p>
+              I also explore proposed AI engineering architectures and
+              portfolio concepts across domains such as finance, retail,
+              industrial intelligence, disaster response and robotics.
+              These concepts help me study system design, technology
+              integration and practical engineering approaches.
+            </p>
+
+            <p>
+              As an entry-level candidate, I am looking for opportunities
+              to learn from experienced teams, contribute to engineering
+              projects and grow through real-world development experience.
+            </p>
+
+          </div>
+
+          <aside class="focus-panel">
+
+            <h3>What I'm Focused On</h3>
+
+            <div class="focus-list">
+
+              <div class="focus-item">
+                <span class="focus-icon">🧠</span>
+                <span>Artificial Intelligence & Machine Learning</span>
+              </div>
+
+              <div class="focus-item">
+                <span class="focus-icon">✨</span>
+                <span>Generative AI, LLMs & RAG</span>
+              </div>
+
+              <div class="focus-item">
+                <span class="focus-icon">🤖</span>
+                <span>Agentic AI & Intelligent Automation</span>
+              </div>
+
+              <div class="focus-item">
+                <span class="focus-icon">💻</span>
+                <span>Backend & Full-Stack Development</span>
+              </div>
+
+              <div class="focus-item">
+                <span class="focus-icon">📊</span>
+                <span>Data Engineering & Analytics</span>
+              </div>
+
+              <div class="focus-item">
+                <span class="focus-icon">☁️</span>
+                <span>Cloud, DevOps & AI Security</span>
+              </div>
+
+            </div>
+
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL INTERESTS -->
+    <section class="section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">// 02 — Technical Interests</div>
+
+          <h2>
+            Technologies That
+            <span class="gradient-text">Inspire Me.</span>
+          </h2>
+
+          <p>
+            The engineering domains I am actively exploring
+            and building my knowledge around.
+          </p>
+        </div>
+
+        <div class="interest-grid">
+
+          <article class="interest-card">
+            <div class="interest-icon">🧠</div>
+            <h3>AI & Machine Learning</h3>
+            <p>
+              Machine learning fundamentals, deep learning,
+              predictive modelling, computer vision,
+              natural language processing and intelligent systems.
+            </p>
+          </article>
+
+          <article class="interest-card">
+            <div class="interest-icon">✨</div>
+            <h3>Generative AI & LLMs</h3>
+            <p>
+              Large language models, prompt engineering,
+              retrieval-augmented generation, embeddings,
+              knowledge retrieval and LLM application architecture.
+            </p>
+          </article>
+
+          <article class="interest-card">
+            <div class="interest-icon">🤖</div>
+            <h3>Agentic AI</h3>
+            <p>
+              AI agents, multi-agent workflows, tool calling,
+              planning, memory, orchestration and
+              intelligent task automation.
+            </p>
+          </article>
+
+          <article class="interest-card">
+            <div class="interest-icon">💻</div>
+            <h3>Software Engineering</h3>
+            <p>
+              Python, JavaScript, TypeScript, backend development,
+              APIs, object-oriented programming, data structures
+              and software architecture.
+            </p>
+          </article>
+
+          <article class="interest-card">
+            <div class="interest-icon">📊</div>
+            <h3>Data Engineering</h3>
+            <p>
+              SQL, relational databases, data processing,
+              ETL concepts, data pipelines, analytics
+              and intelligent data platforms.
+            </p>
+          </article>
+
+          <article class="interest-card">
+            <div class="interest-icon">☁️</div>
+            <h3>Cloud & AI Security</h3>
+            <p>
+              Cloud computing, DevOps, MLOps, LLMOps,
+              secure AI application design and
+              responsible technology development.
+            </p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section education-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">// 03 — Academic Background</div>
+          <h2>My <span class="gradient-text">Education.</span></h2>
+          <p>
+            My academic foundation in computer applications.
+          </p>
+        </div>
+
+        <div class="education-card">
+
+          <div class="education-icon">🎓</div>
+
+          <div class="education-details">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>University of Calicut</p>
+            <p>Field of Study: Computer Applications</p>
+            <p>Kerala, India</p>
+          </div>
+
+          <div class="education-year">2023 — 2026</div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROFESSIONAL VALUES -->
+    <section class="section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">// 04 — How I Approach Engineering</div>
+          <h2>My Engineering <span class="gradient-text">Mindset.</span></h2>
+          <p>
+            Principles that guide my learning and approach
+            to technology.
+          </p>
+        </div>
+
+        <div class="values-grid">
+
+          <div class="value-card">
+            <span>🔍</span>
+            <h3>Curiosity</h3>
+            <p>
+              Exploring new technologies and understanding
+              how systems work.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <span>🧩</span>
+            <h3>Problem Solving</h3>
+            <p>
+              Breaking complex challenges into
+              logical and manageable steps.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <span>📚</span>
+            <h3>Continuous Learning</h3>
+            <p>
+              Strengthening technical foundations
+              through consistent learning.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <span>⚙️</span>
+            <h3>Engineering Thinking</h3>
+            <p>
+              Exploring structured, scalable and
+              maintainable solution architectures.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">// 05 — Learning Milestones</div>
+          <h2>Highlights & <span class="gradient-text">Achievements.</span></h2>
+          <p>
+            Selected milestones from my learning and programming journey.
+          </p>
+        </div>
+
+        <div class="achievement-panel">
+
+          <div class="achievement-item">
+            <div class="achievement-number">500+</div>
+            <h3>Problems Solved</h3>
+            <p>
+              Coding and problem-solving practice.
+            </p>
+          </div>
+
+          <div class="achievement-item">
+            <div class="achievement-number">03</div>
+            <h3>HackerRank Gold Badges</h3>
+            <p>
+              Python, SQL and Problem Solving.
+            </p>
+          </div>
+
+          <div class="achievement-item">
+            <div class="achievement-number">04</div>
+            <h3>Technical Certificates</h3>
+            <p>
+              Python Basic, Problem Solving Basic,
+              SQL Basic and SQL Intermediate.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CAREER GOALS -->
+    <section class="section intro-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">// 06 — Career Direction</div>
+          <h2>Where I'm <span class="gradient-text">Heading.</span></h2>
+        </div>
+
+        <div class="intro-grid">
+
+          <div class="intro-copy">
+            <p>
+              My goal is to begin my professional journey in a
+              technology-driven organization where I can contribute
+              to meaningful engineering work and continuously improve
+              my technical capabilities.
+            </p>
+
+            <p>
+              I am particularly interested in entry-level opportunities
+              in AI engineering, Machine Learning, Generative AI,
+              Agentic AI, software development, backend engineering,
+              data engineering and related technology domains.
+            </p>
+
+            <p>
+              I am open to opportunities across India and willing
+              to relocate for suitable roles. I value collaborative
+              teams, practical learning, engineering quality and
+              opportunities to grow through real-world experience.
+            </p>
+          </div>
+
+          <aside class="focus-panel">
+            <h3>Career Interests</h3>
+
+            <div class="focus-list">
+              <div class="focus-item">
+                <span class="focus-icon">01</span>
+                <span>AI / ML Engineer</span>
+              </div>
+
+              <div class="focus-item">
+                <span class="focus-icon">02</span>
+                <span>GenAI / Agentic AI Engineer</span>
+              </div>
+
+              <div class="focus-item">
+                <span class="focus-icon">03</span>
+                <span>AI Software / Backend Engineer</span>
+              </div>
+
+              <div class="focus-item">
+                <span class="focus-icon">04</span>
+                <span>Data Engineer / Analyst</span>
+              </div>
+
+              <div class="focus-item">
+                <span class="focus-icon">05</span>
+                <span>Full-Stack / Software Developer</span>
+              </div>
+
+              <div class="focus-item">
+                <span class="focus-icon">06</span>
+                <span>MLOps / Cloud / AI Security</span>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+
+        <div class="cta-card">
+
+          <div class="cta-content">
+
+            <div class="section-label">// Let's Connect</div>
+
+            <h2>
+              Open to Learning.
+              <span class="gradient-text">Ready to Contribute.</span>
+            </h2>
+
+            <p>
+              I'm looking forward to connecting with recruiters,
+              engineering professionals and technology teams.
+              If you have a suitable opportunity or would like
+              to discuss technology, let's connect.
+            </p>
+
+            <div class="cta-actions">
+
+              <a href="contact.html" class="btn btn-primary">
+                Contact Me →
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/mohammed-hamil-175097450"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline">
+                LinkedIn ↗
+              </a>
+
+              <a
+                href="https://github.com/pa-mohammed-hamil"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline">
+                GitHub ↗
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+
+      <p>© 2026 HAMIL.AI · P A Mohammed Hamil</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    // MOBILE NAVIGATION
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // INTERACTIVE 3D PROFILE CARD
+
+    const profileCard = document.getElementById("profileCard");
+
+    const canHover = window.matchMedia(
+      "(hover: hover) and (pointer: fine)"
+    ).matches;
+
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (canHover && !reducedMotion) {
+
+      profileCard.addEventListener("pointermove", event => {
+
+        const rect = profileCard.getBoundingClientRect();
+
+        const x = event.clientX - rect.left;
+        const y = event.clientY - rect.top;
+
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+
+        const rotateY = ((x - centerX) / centerX) * 7;
+        const rotateX = ((centerY - y) / centerY) * 7;
+
+        profileCard.style.animation = "none";
+
+        profileCard.style.transform =
+          `rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px)`;
+
+        profileCard.style.boxShadow =
+          "0 30px 80px rgba(0,0,0,.35)";
+      });
+
+      profileCard.addEventListener("pointerleave", () => {
+        profileCard.style.transform = "";
+        profileCard.style.animation = "";
+        profileCard.style.boxShadow = "";
+      });
+    }
+  </script>
+
+</body>
+</html>

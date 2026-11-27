@@ -1,0 +1,1509 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="Professional certifications and technical achievements of P A Mohammed Hamil in Python, SQL and Problem Solving.">
+  <title>Certifications | HAMIL.AI — Mohammed Hamil</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #060a13;
+      --surface: #0c1423;
+      --surface-light: #111e31;
+      --border: rgba(148, 163, 184, .15);
+      --text: #eff6ff;
+      --muted: #91a3bc;
+      --blue: #4f8cff;
+      --cyan: #35d7f5;
+      --purple: #a78bfa;
+      --gold: #f4c76b;
+      --green: #56dfb2;
+      --gradient: linear-gradient(120deg, #4f8cff, #35d7f5, #a78bfa);
+      --font: "Inter", sans-serif;
+      --mono: "DM Mono", monospace;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse at 15% 5%, rgba(41, 99, 204, .15), transparent 35%),
+        radial-gradient(ellipse at 90% 25%, rgba(125, 74, 200, .12), transparent 35%),
+        var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .container {
+      width: min(1160px, calc(100% - 44px));
+      margin: auto;
+    }
+
+    /* BACKGROUND EFFECTS */
+
+    .ambient {
+      position: fixed;
+      width: 350px;
+      height: 350px;
+      border-radius: 50%;
+      filter: blur(110px);
+      opacity: .10;
+      pointer-events: none;
+      z-index: -1;
+      animation: ambientMove 12s ease-in-out infinite alternate;
+    }
+
+    .ambient-one {
+      background: #2777ff;
+      top: 15%;
+      left: -180px;
+    }
+
+    .ambient-two {
+      background: #974cff;
+      right: -180px;
+      top: 55%;
+      animation-delay: -5s;
+    }
+
+    @keyframes ambientMove {
+      from {
+        transform: translate(0, 0) scale(1);
+      }
+      to {
+        transform: translate(65px, 45px) scale(1.2);
+      }
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(6, 10, 19, .86);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+      transition: .25s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--cyan);
+    }
+
+    .nav-links a.active {
+      border-bottom: 2px solid var(--cyan);
+      padding-bottom: 7px;
+    }
+
+    .menu-toggle {
+      display: none;
+      color: white;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      padding: 95px 0 75px;
+      perspective: 1000px;
+    }
+
+    .hero-content {
+      width: 100%;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 15px;
+      border-radius: 50px;
+      background: rgba(53, 215, 245, .06);
+      border: 1px solid rgba(53, 215, 245, .22);
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 13px var(--green);
+    }
+
+    .hero h1 {
+      font-size: clamp(44px, 7.5vw, 82px);
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -4px;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      background-size: 200% auto;
+      color: transparent;
+      background-clip: text;
+      -webkit-background-clip: text;
+      animation: gradientFlow 5s linear infinite;
+    }
+
+    @keyframes gradientFlow {
+      to {
+        background-position: 200% center;
+      }
+    }
+
+    .hero-description {
+      color: var(--muted);
+      max-width: 680px;
+      margin: 24px auto 0;
+      font-size: 13px;
+      line-height: 2;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 13px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .btn {
+      padding: 12px 21px;
+      border-radius: 9px;
+      font-size: 11px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      transition: .25s;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--gradient);
+      color: #06101b;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 35px rgba(53, 170, 245, .2);
+    }
+
+    .btn-outline {
+      border-color: var(--border);
+      color: var(--text);
+      background: rgba(255,255,255,.02);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+
+    /* STATS */
+
+    .stats-section {
+      padding: 0 0 75px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .stat-card {
+      position: relative;
+      overflow: hidden;
+      padding: 24px;
+      text-align: center;
+      background: linear-gradient(145deg, rgba(17, 30, 49, .9), rgba(9, 15, 27, .95));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      transition: .3s;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(53, 215, 245, .4);
+    }
+
+    .stat-number {
+      font-size: 38px;
+      font-weight: 900;
+      letter-spacing: -2px;
+      background: var(--gradient);
+      color: transparent;
+      background-clip: text;
+      -webkit-background-clip: text;
+    }
+
+    .stat-label {
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 1px;
+      margin-top: 5px;
+      text-transform: uppercase;
+    }
+
+    /* SECTION HEADINGS */
+
+    .section {
+      padding: 45px 0 85px;
+    }
+
+    .section-heading {
+      margin-bottom: 32px;
+    }
+
+    .section-label {
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 9px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(27px, 4vw, 40px);
+      letter-spacing: -1.7px;
+      font-weight: 850;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 12px;
+      max-width: 680px;
+      margin-top: 10px;
+    }
+
+    /* FILTERS */
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 30px;
+    }
+
+    .filter-btn {
+      background: rgba(255,255,255,.025);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 9px 15px;
+      border-radius: 30px;
+      font-size: 10px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      color: var(--cyan);
+      border-color: rgba(53, 215, 245, .5);
+      background: rgba(53, 215, 245, .08);
+    }
+
+    /* 3D CERTIFICATE GRID */
+
+    .certificate-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 27px;
+      perspective: 1200px;
+    }
+
+    .certificate-card {
+      min-width: 0;
+      perspective: 1200px;
+      animation: cardEnter .8s both;
+    }
+
+    @keyframes cardEnter {
+      from {
+        opacity: 0;
+        transform: translateY(35px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .certificate-card.hidden {
+      display: none;
+    }
+
+    .certificate-inner {
+      position: relative;
+      height: 100%;
+      min-height: 350px;
+      padding: 13px;
+      background: linear-gradient(145deg, #14253b, #0b1423);
+      border: 1px solid rgba(117, 166, 224, .2);
+      border-radius: 18px;
+      transform-style: preserve-3d;
+      transition: transform .2s ease, border-color .3s, box-shadow .3s;
+      will-change: transform;
+    }
+
+    .certificate-card:hover .certificate-inner {
+      border-color: rgba(53, 215, 245, .55);
+      box-shadow:
+        0 22px 55px rgba(0,0,0,.3),
+        0 0 35px rgba(53, 150, 245, .1);
+    }
+
+    .certificate-art {
+      position: relative;
+      min-height: 210px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 22px;
+      overflow: hidden;
+      border-radius: 11px;
+      background:
+        radial-gradient(circle at 90% 10%, rgba(53, 215, 245, .2), transparent 35%),
+        linear-gradient(135deg, #102b4c, #10182c 60%, #17182e);
+      border: 1px solid rgba(125, 180, 240, .25);
+      transform: translateZ(20px);
+    }
+
+    .certificate-art::before {
+      content: "";
+      position: absolute;
+      width: 210px;
+      height: 210px;
+      right: -80px;
+      bottom: -110px;
+      border: 1px solid rgba(53, 215, 245, .3);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 17px rgba(53, 215, 245, .035),
+        0 0 0 35px rgba(53, 215, 245, .025);
+    }
+
+    .certificate-art::after {
+      content: "";
+      position: absolute;
+      width: 130px;
+      height: 130px;
+      top: -80px;
+      left: 55%;
+      border: 1px solid rgba(167, 139, 250, .3);
+      border-radius: 50%;
+    }
+
+    .certificate-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+    }
+
+    .platform-name {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: #b7d8ff;
+      letter-spacing: 2px;
+      font-weight: 500;
+    }
+
+    .certificate-icon {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      background: rgba(53, 215, 245, .13);
+      border: 1px solid rgba(53, 215, 245, .3);
+      color: var(--cyan);
+      font-size: 21px;
+    }
+
+    .certificate-main {
+      position: relative;
+      z-index: 2;
+      transform: translateZ(10px);
+    }
+
+    .certificate-main small {
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .certificate-main h3 {
+      font-size: clamp(21px, 3vw, 29px);
+      line-height: 1.2;
+      font-weight: 900;
+      letter-spacing: -1px;
+      margin-top: 7px;
+      max-width: 350px;
+    }
+
+    .certificate-main p {
+      color: #9fb7d3;
+      font-size: 10px;
+      margin-top: 9px;
+    }
+
+    .certificate-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+      border-top: 1px solid rgba(255,255,255,.12);
+      padding-top: 13px;
+      margin-top: 22px;
+    }
+
+    .recipient {
+      color: #c6d8ec;
+      font-size: 9px;
+      letter-spacing: .5px;
+    }
+
+    .seal {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      border: 1px solid rgba(53, 215, 245, .55);
+      color: var(--cyan);
+      font-size: 17px;
+      background: rgba(53, 215, 245, .06);
+    }
+
+    .certificate-info {
+      padding: 19px 9px 8px;
+      transform: translateZ(12px);
+    }
+
+    .certificate-info h3 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .certificate-info p {
+      font-size: 10px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+
+    .certificate-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 13px;
+    }
+
+    .tag {
+      color: #a9c7ed;
+      font-size: 9px;
+      font-family: var(--mono);
+      border: 1px solid rgba(79, 140, 255, .2);
+      background: rgba(79, 140, 255, .07);
+      padding: 5px 9px;
+      border-radius: 5px;
+    }
+
+    .certificate-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 15px;
+      gap: 10px;
+    }
+
+    .certificate-type {
+      color: var(--green);
+      font-family: var(--mono);
+      font-size: 9px;
+    }
+
+    .credential-note {
+      color: var(--muted);
+      font-size: 9px;
+    }
+
+    /* HACKERRANK ACHIEVEMENTS */
+
+    .badges-section {
+      padding: 75px 0;
+      background: linear-gradient(180deg, rgba(13, 23, 40, .65), rgba(7, 11, 20, .4));
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 17px;
+    }
+
+    .achievement-card {
+      position: relative;
+      text-align: center;
+      padding: 27px 19px;
+      background: linear-gradient(145deg, #131f32, #0b1421);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      transition: .3s;
+      overflow: hidden;
+    }
+
+    .achievement-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(244, 199, 107, .45);
+      box-shadow: 0 15px 40px rgba(0,0,0,.2);
+    }
+
+    .gold-emblem {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 16px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 25%, #fff2b5, #e7b84e 45%, #9e691d);
+      color: #362108;
+      font-size: 29px;
+      box-shadow:
+        0 0 0 7px rgba(244, 199, 107, .07),
+        0 0 30px rgba(244, 199, 107, .15);
+    }
+
+    .achievement-card h3 {
+      font-size: 14px;
+      margin-bottom: 7px;
+    }
+
+    .achievement-card p {
+      color: var(--muted);
+      font-size: 10px;
+      line-height: 1.8;
+    }
+
+    .gold-label {
+      display: inline-block;
+      margin-top: 14px;
+      color: var(--gold);
+      border: 1px solid rgba(244, 199, 107, .3);
+      background: rgba(244, 199, 107, .07);
+      border-radius: 30px;
+      padding: 6px 12px;
+      font-family: var(--mono);
+      font-size: 9px;
+      letter-spacing: 1px;
+    }
+
+    /* SKILLS COVERED */
+
+    .skills-section {
+      padding: 85px 0;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 13px;
+    }
+
+    .skill-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: .25s;
+    }
+
+    .skill-item:hover {
+      border-color: rgba(53, 215, 245, .4);
+      background: var(--surface-light);
+      transform: translateY(-3px);
+    }
+
+    .skill-icon {
+      width: 35px;
+      height: 35px;
+      display: grid;
+      place-items: center;
+      border-radius: 9px;
+      background: rgba(79, 140, 255, .12);
+      font-size: 16px;
+    }
+
+    .skill-item strong {
+      display: block;
+      font-size: 11px;
+    }
+
+    .skill-item small {
+      display: block;
+      font-size: 9px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    /* ACHIEVEMENT BANNER */
+
+    .banner-section {
+      padding: 15px 0 90px;
+    }
+
+    .banner {
+      position: relative;
+      overflow: hidden;
+      padding: 44px;
+      border-radius: 20px;
+      border: 1px solid rgba(79, 140, 255, .28);
+      background:
+        radial-gradient(circle at 85% 20%, rgba(167, 139, 250, .2), transparent 35%),
+        linear-gradient(115deg, #10294a, #111b35 55%, #17132f);
+    }
+
+    .banner::after {
+      content: "";
+      position: absolute;
+      right: -90px;
+      top: -150px;
+      width: 340px;
+      height: 340px;
+      border: 1px solid rgba(53, 215, 245, .2);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 25px rgba(53, 215, 245, .025),
+        0 0 0 55px rgba(53, 215, 245, .02);
+    }
+
+    .banner-content {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+    }
+
+    .banner h2 {
+      font-size: clamp(25px, 4vw, 39px);
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      line-height: 1.25;
+    }
+
+    .banner p {
+      color: #a9bed7;
+      font-size: 11px;
+      margin-top: 13px;
+      line-height: 1.9;
+    }
+
+    .banner .btn {
+      margin-top: 23px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 25px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .footer-inner p {
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .footer-links a:hover {
+      color: var(--cyan);
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 76px;
+        padding: 22px;
+        flex-direction: column;
+        align-items: stretch;
+        background: #0b1322;
+        border-bottom: 1px solid var(--border);
+        gap: 18px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 650px) {
+      .container {
+        width: calc(100% - 30px);
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 80px 0 60px;
+      }
+
+      .hero h1 {
+        letter-spacing: -2.5px;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .certificate-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .badge-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .banner {
+        padding: 28px;
+      }
+
+      .footer-inner {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .footer-links {
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .certificate-art {
+        padding: 16px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="logo">HAMIL<span>.</span>AI</a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="certificates.html" class="active">Certificates</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact ↗</a></li>
+      </ul>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-content">
+
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Learning · Credentials · Growth
+        </div>
+
+        <h1>
+          Verified Learning.
+          <br>
+          <span class="gradient-text">Technical Growth.</span>
+        </h1>
+
+        <p class="hero-description">
+          A collection of professional learning credentials and
+          technical achievements demonstrating my commitment to
+          programming, database management, analytical thinking
+          and continuous development.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#certificates" class="btn btn-primary">
+            Explore Certificates ↓
+          </a>
+
+          <a
+            href="https://www.hackerrank.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline">
+            HackerRank ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="stats-section">
+      <div class="container">
+
+        <div class="stats-grid">
+
+          <div class="stat-card">
+            <div class="stat-number">04</div>
+            <div class="stat-label">Confirmed Certificates</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-number">03</div>
+            <div class="stat-label">Gold Badge Categories</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Problems Solved</div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section" id="certificates">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">// 01 — Professional Credentials</div>
+
+          <h2>
+            My <span class="gradient-text">Certifications.</span>
+          </h2>
+
+          <p>
+            Technical certifications earned through HackerRank,
+            covering programming fundamentals, SQL and structured
+            problem-solving.
+          </p>
+        </div>
+
+        <!-- FILTERS -->
+        <div class="filter-row">
+          <button class="filter-btn active" data-filter="all">All Certificates</button>
+          <button class="filter-btn" data-filter="python">Python</button>
+          <button class="filter-btn" data-filter="sql">SQL</button>
+          <button class="filter-btn" data-filter="problem">Problem Solving</button>
+        </div>
+
+        <div class="certificate-grid">
+
+          <!-- PYTHON BASIC -->
+          <article class="certificate-card" data-category="python">
+            <div class="certificate-inner">
+
+              <div class="certificate-art">
+
+                <div class="certificate-top">
+                  <span class="platform-name">HACKERRANK</span>
+                  <div class="certificate-icon">🐍</div>
+                </div>
+
+                <div class="certificate-main">
+                  <small>Technical Certification</small>
+                  <h3>Python (Basic)</h3>
+                  <p>Programming Fundamentals & Python Concepts</p>
+                </div>
+
+                <div class="certificate-bottom">
+                  <span class="recipient">PA MOHAMMED HAMIL</span>
+                  <div class="seal">✦</div>
+                </div>
+
+              </div>
+
+              <div class="certificate-info">
+                <h3>Python Basic Certificate</h3>
+
+                <p>
+                  Demonstrates foundational Python programming
+                  knowledge and understanding of core programming concepts.
+                </p>
+
+                <div class="certificate-tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">Programming</span>
+                  <span class="tag">Fundamentals</span>
+                </div>
+
+                <div class="certificate-footer">
+                  <span class="certificate-type">● CONFIRMED CREDENTIAL</span>
+                  <span class="credential-note">HackerRank</span>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- PROBLEM SOLVING BASIC -->
+          <article class="certificate-card" data-category="problem">
+            <div class="certificate-inner">
+
+              <div class="certificate-art">
+
+                <div class="certificate-top">
+                  <span class="platform-name">HACKERRANK</span>
+                  <div class="certificate-icon">🧩</div>
+                </div>
+
+                <div class="certificate-main">
+                  <small>Technical Certification</small>
+                  <h3>Problem Solving (Basic)</h3>
+                  <p>Logical Thinking & Programming Challenges</p>
+                </div>
+
+                <div class="certificate-bottom">
+                  <span class="recipient">PA MOHAMMED HAMIL</span>
+                  <div class="seal">✦</div>
+                </div>
+
+              </div>
+
+              <div class="certificate-info">
+                <h3>Problem Solving Basic Certificate</h3>
+
+                <p>
+                  Demonstrates foundational problem-solving ability,
+                  logical reasoning and programming-based approaches
+                  to computational challenges.
+                </p>
+
+                <div class="certificate-tags">
+                  <span class="tag">Logic</span>
+                  <span class="tag">Algorithms</span>
+                  <span class="tag">Problem Solving</span>
+                </div>
+
+                <div class="certificate-footer">
+                  <span class="certificate-type">● CONFIRMED CREDENTIAL</span>
+                  <span class="credential-note">HackerRank</span>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- SQL BASIC -->
+          <article class="certificate-card" data-category="sql">
+            <div class="certificate-inner">
+
+              <div class="certificate-art">
+
+                <div class="certificate-top">
+                  <span class="platform-name">HACKERRANK</span>
+                  <div class="certificate-icon">🗄️</div>
+                </div>
+
+                <div class="certificate-main">
+                  <small>Technical Certification</small>
+                  <h3>SQL (Basic)</h3>
+                  <p>Database Queries & Relational Data Concepts</p>
+                </div>
+
+                <div class="certificate-bottom">
+                  <span class="recipient">PA MOHAMMED HAMIL</span>
+                  <div class="seal">✦</div>
+                </div>
+
+              </div>
+
+              <div class="certificate-info">
+                <h3>SQL Basic Certificate</h3>
+
+                <p>
+                  Demonstrates foundational SQL knowledge and
+                  understanding of database queries and relational
+                  data operations.
+                </p>
+
+                <div class="certificate-tags">
+                  <span class="tag">SQL</span>
+                  <span class="tag">Databases</span>
+                  <span class="tag">Queries</span>
+                </div>
+
+                <div class="certificate-footer">
+                  <span class="certificate-type">● CONFIRMED CREDENTIAL</span>
+                  <span class="credential-note">HackerRank</span>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- SQL INTERMEDIATE -->
+          <article class="certificate-card" data-category="sql">
+            <div class="certificate-inner">
+
+              <div class="certificate-art">
+
+                <div class="certificate-top">
+                  <span class="platform-name">HACKERRANK</span>
+                  <div class="certificate-icon">⚡</div>
+                </div>
+
+                <div class="certificate-main">
+                  <small>Technical Certification</small>
+                  <h3>SQL (Intermediate)</h3>
+                  <p>Intermediate Database Querying Concepts</p>
+                </div>
+
+                <div class="certificate-bottom">
+                  <span class="recipient">PA MOHAMMED HAMIL</span>
+                  <div class="seal">✦</div>
+                </div>
+
+              </div>
+
+              <div class="certificate-info">
+                <h3>SQL Intermediate Certificate</h3>
+
+                <p>
+                  Demonstrates intermediate-level SQL learning
+                  and database query skills beyond foundational
+                  SQL concepts.
+                </p>
+
+                <div class="certificate-tags">
+                  <span class="tag">SQL</span>
+                  <span class="tag">Data Querying</span>
+                  <span class="tag">Databases</span>
+                </div>
+
+                <div class="certificate-footer">
+                  <span class="certificate-type">● CONFIRMED CREDENTIAL</span>
+                  <span class="credential-note">HackerRank</span>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- HACKERRANK BADGES -->
+    <section class="badges-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">// 02 — Competitive Programming</div>
+
+          <h2>
+            HackerRank <span class="gradient-text">Gold Badges.</span>
+          </h2>
+
+          <p>
+            Additional coding-platform achievements across Python,
+            SQL and Problem Solving. These are badge achievements,
+            listed separately from formal certificates.
+          </p>
+        </div>
+
+        <div class="badge-grid">
+
+          <div class="achievement-card">
+            <div class="gold-emblem">🐍</div>
+            <h3>Python</h3>
+            <p>
+              Gold badge achievement in Python on HackerRank.
+            </p>
+            <span class="gold-label">GOLD BADGE</span>
+          </div>
+
+          <div class="achievement-card">
+            <div class="gold-emblem">▤</div>
+            <h3>SQL</h3>
+            <p>
+              Gold badge achievement in SQL on HackerRank.
+            </p>
+            <span class="gold-label">GOLD BADGE</span>
+          </div>
+
+          <div class="achievement-card">
+            <div class="gold-emblem">⚙</div>
+            <h3>Problem Solving</h3>
+            <p>
+              Gold badge achievement in Problem Solving on HackerRank.
+            </p>
+            <span class="gold-label">GOLD BADGE</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">// 03 — Learning Domains</div>
+
+          <h2>
+            Technical <span class="gradient-text">Foundation.</span>
+          </h2>
+
+          <p>
+            Core technical areas represented by the listed
+            certifications and coding achievements.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+
+          <div class="skill-item">
+            <div class="skill-icon">🐍</div>
+            <div>
+              <strong>Python</strong>
+              <small>Programming</small>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-icon">🗄️</div>
+            <div>
+              <strong>SQL</strong>
+              <small>Database Queries</small>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-icon">🧩</div>
+            <div>
+              <strong>Problem Solving</strong>
+              <small>Logical Reasoning</small>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-icon">📐</div>
+            <div>
+              <strong>Algorithms</strong>
+              <small>Computational Thinking</small>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTINUOUS LEARNING -->
+    <section class="banner-section">
+      <div class="container">
+
+        <div class="banner">
+          <div class="banner-content">
+
+            <div class="section-label">// 04 — Continuous Improvement</div>
+
+            <h2>
+              Learning Today.
+              <span class="gradient-text">Engineering Tomorrow.</span>
+            </h2>
+
+            <p>
+              Certifications are one part of my development journey.
+              I continue strengthening my technical foundation through
+              coding practice, problem-solving exercises, independent
+              learning and conceptual AI engineering projects.
+            </p>
+
+            <a
+              href="https://github.com/pa-mohammed-hamil"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary">
+              Explore GitHub ↗
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+
+      <p>© 2026 HAMIL.AI · P A Mohammed Hamil</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a
+          href="https://www.linkedin.com/in/mohammed-hamil-175097450"
+          target="_blank"
+          rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    // MOBILE NAVIGATION
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // CERTIFICATE FILTERING
+
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const certificateCards = document.querySelectorAll(".certificate-card");
+
+    filterButtons.forEach(button => {
+      button.addEventListener("click", () => {
+
+        filterButtons.forEach(item => {
+          item.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        const filter = button.dataset.filter;
+
+        certificateCards.forEach(card => {
+          const category = card.dataset.category;
+
+          const matches =
+            filter === "all" || category === filter;
+
+          card.classList.toggle("hidden", !matches);
+        });
+      });
+    });
+
+    // INTERACTIVE 3D CERTIFICATE TILT
+
+    const cards = document.querySelectorAll(".certificate-card");
+
+    const supportsHover = window.matchMedia(
+      "(hover: hover) and (pointer: fine)"
+    ).matches;
+
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (supportsHover && !reducedMotion) {
+
+      cards.forEach(card => {
+        const inner = card.querySelector(".certificate-inner");
+
+        card.addEventListener("pointermove", event => {
+
+          const rect = card.getBoundingClientRect();
+
+          const x = event.clientX - rect.left;
+          const y = event.clientY - rect.top;
+
+          const centerX = rect.width / 2;
+          const centerY = rect.height / 2;
+
+          const rotateY = ((x - centerX) / centerX) * 6;
+          const rotateX = ((centerY - y) / centerY) * 6;
+
+          inner.style.transform =
+            `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+        });
+
+        card.addEventListener("pointerleave", () => {
+          inner.style.transform =
+            "rotateX(0deg) rotateY(0deg)";
+        });
+      });
+
+    }
+  </script>
+
+</body>
+</html>

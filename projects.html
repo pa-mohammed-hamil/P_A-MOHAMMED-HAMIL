@@ -1,0 +1,1660 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="Explore AI, Agentic AI, GenAI, Machine Learning, software engineering and intelligent automation concepts by P A Mohammed Hamil.">
+  <title>Projects | HAMIL.AI — Mohammed Hamil</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0c1220;
+      --surface2: #101a2b;
+      --border: rgba(148, 163, 184, .13);
+      --text: #edf4ff;
+      --muted: #91a0b8;
+      --blue: #4f8cff;
+      --cyan: #32d5f5;
+      --purple: #a78bfa;
+      --green: #54e0b0;
+      --gradient: linear-gradient(120deg, #4f8cff, #32d5f5 55%, #a78bfa);
+      --radius: 20px;
+      --mono: "DM Mono", monospace;
+      --font: "Inter", sans-serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background:
+        radial-gradient(ellipse at 10% 0%, rgba(40, 91, 180, .13), transparent 35%),
+        radial-gradient(ellipse at 90% 20%, rgba(126, 87, 194, .10), transparent 30%),
+        var(--bg);
+      color: var(--text);
+      font-family: var(--font);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input { font: inherit; }
+
+    .container {
+      width: min(1160px, calc(100% - 44px));
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 11, 20, .83);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 900;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      transition: color .2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--cyan);
+    }
+
+    .nav-cta {
+      border: 1px solid rgba(50, 213, 245, .4);
+      color: var(--cyan) !important;
+      padding: 9px 16px;
+      border-radius: 9px;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 100px 0 68px;
+      text-align: center;
+      position: relative;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--cyan);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border: 1px solid rgba(50, 213, 245, .22);
+      background: rgba(50, 213, 245, .06);
+      padding: 9px 15px;
+      border-radius: 50px;
+      margin-bottom: 25px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--green);
+      border-radius: 50%;
+      box-shadow: 0 0 12px var(--green);
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.08;
+      letter-spacing: -4px;
+      font-weight: 900;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      color: transparent;
+      background-clip: text;
+      -webkit-background-clip: text;
+    }
+
+    .hero-description {
+      color: var(--muted);
+      max-width: 690px;
+      margin: 25px auto 0;
+      font-size: 15px;
+      line-height: 1.9;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 13px;
+      flex-wrap: wrap;
+      margin-top: 32px;
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      transition: .25s;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--gradient);
+      color: #06101d;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(50, 150, 245, .22);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+
+    /* STATS */
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 1px solid var(--border);
+      background: rgba(13, 22, 37, .72);
+      border-radius: 18px;
+      margin: 12px auto 80px;
+      overflow: hidden;
+    }
+
+    .stat {
+      padding: 23px 12px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+
+    .stat:last-child { border: 0; }
+
+    .stat strong {
+      display: block;
+      font-size: 27px;
+      font-weight: 900;
+      letter-spacing: -1px;
+      background: var(--gradient);
+      color: transparent;
+      background-clip: text;
+      -webkit-background-clip: text;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* SECTION */
+
+    .section-heading {
+      margin-bottom: 30px;
+    }
+
+    .section-label {
+      font-family: var(--mono);
+      color: var(--cyan);
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(27px, 4vw, 40px);
+      letter-spacing: -1.8px;
+      font-weight: 850;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 13px;
+      max-width: 650px;
+      margin-top: 9px;
+    }
+
+    /* FILTERS */
+
+    .projects-section {
+      padding-bottom: 95px;
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 25px;
+    }
+
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 9px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 9px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: rgba(50, 213, 245, .1);
+      color: var(--cyan);
+      border-color: rgba(50, 213, 245, .4);
+    }
+
+    .search-box {
+      min-width: min(260px, 100%);
+      padding: 11px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      color: white;
+      outline: none;
+      font-size: 12px;
+    }
+
+    .search-box:focus {
+      border-color: var(--cyan);
+      box-shadow: 0 0 0 3px rgba(50, 213, 245, .08);
+    }
+
+    .results-line {
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 10px;
+      margin: 0 0 18px;
+    }
+
+    /* PROJECT CARDS */
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background:
+        linear-gradient(145deg, rgba(17, 29, 48, .96), rgba(10, 16, 28, .98));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform .3s, border-color .3s, box-shadow .3s;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(79, 140, 255, .55);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, .25);
+    }
+
+    .project-visual {
+      min-height: 180px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(79, 140, 255, .22), transparent 55%),
+        linear-gradient(135deg, #101e36, #0a1020);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-visual::before,
+    .project-visual::after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(120, 170, 255, .12);
+      border-radius: 50%;
+      width: 210px;
+      height: 210px;
+    }
+
+    .project-visual::after {
+      width: 290px;
+      height: 290px;
+    }
+
+    .visual-icon {
+      font-size: 55px;
+      z-index: 1;
+      filter: drop-shadow(0 0 25px rgba(50, 213, 245, .3));
+    }
+
+    .visual-index {
+      position: absolute;
+      top: 16px;
+      left: 17px;
+      color: rgba(255,255,255,.48);
+      font-family: var(--mono);
+      font-size: 11px;
+    }
+
+    .visual-category {
+      position: absolute;
+      right: 15px;
+      top: 14px;
+      font-family: var(--mono);
+      font-size: 9px;
+      color: var(--cyan);
+      background: rgba(7, 11, 20, .65);
+      border: 1px solid rgba(50, 213, 245, .2);
+      padding: 6px 9px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .project-content {
+      padding: 23px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .project-topline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .project-type {
+      color: var(--purple);
+      font-family: var(--mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .concept-badge {
+      color: #f3c879;
+      background: rgba(243, 200, 121, .08);
+      border: 1px solid rgba(243, 200, 121, .2);
+      font-family: var(--mono);
+      font-size: 9px;
+      padding: 5px 8px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .project-content h3 {
+      font-size: 21px;
+      letter-spacing: -.6px;
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    .project-description {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.85;
+      margin-bottom: 18px;
+    }
+
+    .feature-title {
+      color: #dce8f9;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .feature-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px 14px;
+      margin-bottom: 19px;
+      list-style: none;
+    }
+
+    .feature-list li {
+      color: #aab8ce;
+      font-size: 10px;
+      line-height: 1.6;
+      display: flex;
+      gap: 7px;
+    }
+
+    .feature-list li::before {
+      content: "✦";
+      color: var(--cyan);
+      flex-shrink: 0;
+    }
+
+    .tech-stack {
+      display: flex;
+      gap: 7px;
+      flex-wrap: wrap;
+      margin-top: auto;
+      padding-top: 15px;
+      border-top: 1px solid var(--border);
+    }
+
+    .tech {
+      font-family: var(--mono);
+      font-size: 9px;
+      color: #a9c9ff;
+      background: rgba(79, 140, 255, .09);
+      border: 1px solid rgba(79, 140, 255, .16);
+      padding: 6px 9px;
+      border-radius: 5px;
+    }
+
+    .project-actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .details-toggle {
+      background: transparent;
+      color: var(--cyan);
+      border: 0;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 7px 0;
+    }
+
+    .details-toggle:hover { color: white; }
+
+    .project-number {
+      color: #60718c;
+      font-family: var(--mono);
+      font-size: 10px;
+    }
+
+    /* EXPANDABLE DETAILS */
+
+    .project-details {
+      display: none;
+      margin-top: 17px;
+      padding-top: 17px;
+      border-top: 1px solid var(--border);
+    }
+
+    .project-card.expanded .project-details {
+      display: block;
+    }
+
+    .project-details h4 {
+      color: var(--cyan);
+      font-size: 11px;
+      margin: 15px 0 6px;
+    }
+
+    .project-details h4:first-child { margin-top: 0; }
+
+    .project-details p {
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    .project-details ul {
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .project-details li { margin: 5px 0; }
+
+    .no-results {
+      display: none;
+      text-align: center;
+      padding: 50px 20px;
+      border: 1px dashed var(--border);
+      border-radius: 15px;
+      color: var(--muted);
+      grid-column: 1 / -1;
+    }
+
+    /* ENGINEERING APPROACH */
+
+    .approach {
+      padding: 75px 0;
+      border-top: 1px solid var(--border);
+      background: rgba(12, 18, 32, .45);
+    }
+
+    .approach-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 30px;
+    }
+
+    .approach-card {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 15px;
+      padding: 22px;
+    }
+
+    .approach-icon {
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    .approach-card h3 {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .approach-card p {
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    /* DISCLAIMER */
+
+    .transparency {
+      margin: 55px auto 0;
+      padding: 20px 22px;
+      border: 1px solid rgba(243, 200, 121, .2);
+      background: rgba(243, 200, 121, .045);
+      border-radius: 13px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .transparency-icon { font-size: 20px; }
+
+    .transparency strong {
+      display: block;
+      color: #f3c879;
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .transparency p {
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    /* CTA + FOOTER */
+
+    .contact-cta {
+      padding: 85px 0;
+      text-align: center;
+    }
+
+    .contact-cta h2 {
+      font-size: clamp(29px, 5vw, 45px);
+      letter-spacing: -2px;
+      margin-bottom: 12px;
+    }
+
+    .contact-cta p {
+      color: var(--muted);
+      font-size: 13px;
+      max-width: 540px;
+      margin: 0 auto 25px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 25px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .footer-inner p {
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .footer-links a:hover { color: var(--cyan); }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 850px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        padding: 22px;
+        background: #0b1220;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+      }
+
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: block; }
+      .project-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 620px) {
+      .container { width: min(100% - 30px, 1160px); }
+      .hero { padding: 72px 0 45px; }
+      h1 { letter-spacing: -2.5px; }
+      .stats { grid-template-columns: 1fr 1fr; margin-bottom: 60px; }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+      .project-grid { grid-template-columns: 1fr; }
+      .approach-grid { grid-template-columns: 1fr; }
+      .toolbar { align-items: stretch; }
+      .search-box { width: 100%; }
+      .feature-list { grid-template-columns: 1fr 1fr; }
+      .project-content { padding: 19px; }
+      .footer-inner { justify-content: center; text-align: center; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="index.html">HAMIL<span>.</span>AI</a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="certificates.html">Certificates</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a class="nav-cta" href="contact.html">Let's Connect ↗</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Engineering & Innovation
+        </div>
+
+        <h1>
+          Building Ideas Into
+          <span class="gradient-text">Intelligent Systems.</span>
+        </h1>
+
+        <p class="hero-description">
+          Exploring the intersection of Artificial Intelligence,
+          Generative AI, Agentic Systems, Machine Learning and
+          Software Engineering through ambitious project architectures
+          designed to solve meaningful real-world problems.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#all-projects" class="btn btn-primary">
+            Explore Projects ↓
+          </a>
+          <a href="contact.html" class="btn btn-outline">
+            Discuss an Idea ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT STATS -->
+    <div class="container">
+      <div class="stats">
+        <div class="stat">
+          <strong>07</strong>
+          <span>Portfolio Concepts</span>
+        </div>
+        <div class="stat">
+          <strong>AI +</strong>
+          <span>Intelligent Systems</span>
+        </div>
+        <div class="stat">
+          <strong>Multi</strong>
+          <span>Domain Engineering</span>
+        </div>
+        <div class="stat">
+          <strong>End-to-End</strong>
+          <span>System Thinking</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <section class="projects-section" id="all-projects">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label">// 01 — Project Portfolio</div>
+          <h2>Featured <span class="gradient-text">Projects.</span></h2>
+          <p>
+            A collection of proposed AI-powered platforms, intelligent
+            applications and engineering architectures across multiple domains.
+            Explore each concept to understand its purpose, features and design direction.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="genai">GenAI</button>
+            <button class="filter-btn" data-filter="agentic">Agentic AI</button>
+            <button class="filter-btn" data-filter="ml">AI / ML</button>
+            <button class="filter-btn" data-filter="industry">Industry</button>
+            <button class="filter-btn" data-filter="robotics">Robotics</button>
+          </div>
+
+          <input
+            class="search-box"
+            id="projectSearch"
+            type="search"
+            placeholder="⌕ Search projects or technologies..."
+            aria-label="Search projects">
+        </div>
+
+        <div class="results-line" id="resultsLine" aria-live="polite">
+          SHOWING 7 PROJECTS
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+
+          <!-- 01 LEXORA AI -->
+          <article class="project-card" data-category="genai agentic"
+            data-search="lexora ai legal artificial intelligence legaltech rag llm document intelligence research">
+            <div class="project-visual">
+              <span class="visual-index">PROJECT / 001</span>
+              <span class="visual-category">LegalTech AI</span>
+              <div class="visual-icon">⚖️</div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-topline">
+                <span class="project-type">GenAI · Legal Intelligence</span>
+                <span class="concept-badge">Concept Architecture</span>
+              </div>
+
+              <h3>Lexora AI</h3>
+
+              <p class="project-description">
+                A proposed AI-powered legal intelligence platform designed
+                to simplify legal research, document understanding and
+                knowledge discovery through conversational AI and retrieval systems.
+              </p>
+
+              <div class="feature-title">Core Capabilities</div>
+              <ul class="feature-list">
+                <li>Legal document intelligence</li>
+                <li>AI-powered legal research</li>
+                <li>Retrieval-Augmented Generation</li>
+                <li>Context-aware conversations</li>
+                <li>Document summarization</li>
+                <li>Source-grounded responses</li>
+              </ul>
+
+              <div class="tech-stack">
+                <span class="tech">Python</span>
+                <span class="tech">LLMs</span>
+                <span class="tech">RAG</span>
+                <span class="tech">NLP</span>
+                <span class="tech">Vector DB</span>
+                <span class="tech">FastAPI</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="details-toggle" aria-expanded="false">
+                  Explore Architecture ↗
+                </button>
+                <span class="project-number">01 / 07</span>
+              </div>
+
+              <div class="project-details">
+                <h4>Problem Space</h4>
+                <p>
+                  Legal information can be complex, lengthy and difficult to
+                  navigate. Finding relevant information across documents
+                  requires time and careful research.
+                </p>
+
+                <h4>Proposed Solution</h4>
+                <p>
+                  A conversational legal knowledge assistant that could
+                  retrieve relevant passages from an approved document
+                  collection, summarize information and provide traceable
+                  source references.
+                </p>
+
+                <h4>Architecture Direction</h4>
+                <ul>
+                  <li>Document ingestion and text extraction</li>
+                  <li>Chunking, embeddings and vector retrieval</li>
+                  <li>Hybrid search and context assembly</li>
+                  <li>LLM response generation with citations</li>
+                  <li>Evaluation, privacy and access controls</li>
+                </ul>
+
+                <h4>Important Design Consideration</h4>
+                <p>
+                  Legal outputs would require source verification,
+                  jurisdiction awareness and appropriate professional review.
+                  The system would not replace legal advice.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 FINCO AI -->
+          <article class="project-card" data-category="genai ml agentic"
+            data-search="finco finance intelligence cfo copilot financial analytics forecasting tensorflow python">
+            <div class="project-visual">
+              <span class="visual-index">PROJECT / 002</span>
+              <span class="visual-category">FinTech AI</span>
+              <div class="visual-icon">📊</div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-topline">
+                <span class="project-type">AI · Finance Intelligence</span>
+                <span class="concept-badge">Concept Architecture</span>
+              </div>
+
+              <h3>FinCo AI — Finance Intelligence</h3>
+
+              <p class="project-description">
+                A proposed AI-powered finance intelligence platform and
+                CFO copilot for financial analysis, forecasting, business
+                insights and decision-support workflows.
+              </p>
+
+              <div class="feature-title">Core Capabilities</div>
+              <ul class="feature-list">
+                <li>Financial data intelligence</li>
+                <li>AI-assisted forecasting</li>
+                <li>Business performance insights</li>
+                <li>Conversational CFO copilot</li>
+                <li>Financial anomaly detection</li>
+                <li>Interactive analytics dashboard</li>
+              </ul>
+
+              <div class="tech-stack">
+                <span class="tech">Python</span>
+                <span class="tech">TensorFlow</span>
+                <span class="tech">Machine Learning</span>
+                <span class="tech">SQL</span>
+                <span class="tech">GenAI</span>
+                <span class="tech">Data Analytics</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="details-toggle" aria-expanded="false">
+                  Explore Architecture ↗
+                </button>
+                <span class="project-number">02 / 07</span>
+              </div>
+
+              <div class="project-details">
+                <h4>Problem Space</h4>
+                <p>
+                  Business financial information can be spread across
+                  reports, transactions and spreadsheets, making it
+                  difficult to identify trends and understand performance.
+                </p>
+
+                <h4>Proposed Solution</h4>
+                <p>
+                  A unified financial intelligence experience combining
+                  analytics, machine learning and a natural-language
+                  assistant to support financial decision-making.
+                </p>
+
+                <h4>Architecture Direction</h4>
+                <ul>
+                  <li>Financial data ingestion and validation</li>
+                  <li>SQL-based transformation and analytics</li>
+                  <li>Forecasting and anomaly-detection models</li>
+                  <li>LLM-powered financial question answering</li>
+                  <li>Dashboard, reporting and access management</li>
+                </ul>
+
+                <h4>Design Considerations</h4>
+                <p>
+                  Financial data protection, auditability, explainability
+                  and human approval for important decisions.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 INDUSTRIAL AI -->
+          <article class="project-card" data-category="ml industry agentic"
+            data-search="industrial predictive maintenance safety emergency ai 4.0 iot computer vision sensors anomaly detection">
+            <div class="project-visual">
+              <span class="visual-index">PROJECT / 003</span>
+              <span class="visual-category">Industrial AI</span>
+              <div class="visual-icon">🏭</div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-topline">
+                <span class="project-type">AI / ML · Industry 4.0</span>
+                <span class="concept-badge">Concept Architecture</span>
+              </div>
+
+              <h3>Industrial Predictive Maintenance, Safety & Emergency AI 4.0</h3>
+
+              <p class="project-description">
+                A proposed industrial intelligence platform combining
+                predictive maintenance, equipment monitoring, workplace
+                safety intelligence and emergency-response support.
+              </p>
+
+              <div class="feature-title">Core Capabilities</div>
+              <ul class="feature-list">
+                <li>Predictive maintenance</li>
+                <li>Sensor-based monitoring</li>
+                <li>Equipment anomaly detection</li>
+                <li>Computer vision safety analysis</li>
+                <li>Emergency alert workflows</li>
+                <li>Operational intelligence dashboard</li>
+              </ul>
+
+              <div class="tech-stack">
+                <span class="tech">Python</span>
+                <span class="tech">Machine Learning</span>
+                <span class="tech">Computer Vision</span>
+                <span class="tech">IoT</span>
+                <span class="tech">SQL</span>
+                <span class="tech">Edge AI</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="details-toggle" aria-expanded="false">
+                  Explore Architecture ↗
+                </button>
+                <span class="project-number">03 / 07</span>
+              </div>
+
+              <div class="project-details">
+                <h4>Problem Space</h4>
+                <p>
+                  Unexpected equipment failures, delayed maintenance
+                  decisions and workplace safety incidents can affect
+                  industrial productivity and personnel.
+                </p>
+
+                <h4>Proposed Solution</h4>
+                <p>
+                  An integrated system that could analyze machine
+                  telemetry, identify unusual patterns and support
+                  safety monitoring and emergency notifications.
+                </p>
+
+                <h4>Architecture Direction</h4>
+                <ul>
+                  <li>Sensor and industrial data ingestion</li>
+                  <li>Time-series processing and feature engineering</li>
+                  <li>Predictive maintenance models</li>
+                  <li>Computer vision for defined safety use cases</li>
+                  <li>Alert prioritization and monitoring dashboards</li>
+                </ul>
+
+                <h4>Design Considerations</h4>
+                <p>
+                  Reliability, edge-device constraints, false-positive
+                  management and human verification for safety-critical alerts.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 RETAIL INTELLIGENCE -->
+          <article class="project-card" data-category="genai agentic"
+            data-search="retail intelligence genai copilot retail analytics customer insights inventory conversational AI">
+            <div class="project-visual">
+              <span class="visual-index">PROJECT / 004</span>
+              <span class="visual-category">RetailTech AI</span>
+              <div class="visual-icon">🛍️</div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-topline">
+                <span class="project-type">GenAI · Retail Intelligence</span>
+                <span class="concept-badge">Concept Architecture</span>
+              </div>
+
+              <h3>Retail Intelligence & GenAI Copilot</h3>
+
+              <p class="project-description">
+                A proposed intelligent retail platform designed to
+                combine business analytics, customer insights and
+                conversational AI for retail decision support.
+              </p>
+
+              <div class="feature-title">Core Capabilities</div>
+              <ul class="feature-list">
+                <li>Retail performance analytics</li>
+                <li>Natural-language data queries</li>
+                <li>Inventory intelligence</li>
+                <li>Customer behavior insights</li>
+                <li>Sales trend analysis</li>
+                <li>AI-generated business reports</li>
+              </ul>
+
+              <div class="tech-stack">
+                <span class="tech">Python</span>
+                <span class="tech">GenAI</span>
+                <span class="tech">SQL</span>
+                <span class="tech">RAG</span>
+                <span class="tech">FastAPI</span>
+                <span class="tech">Analytics</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="details-toggle" aria-expanded="false">
+                  Explore Architecture ↗
+                </button>
+                <span class="project-number">04 / 07</span>
+              </div>
+
+              <div class="project-details">
+                <h4>Problem Space</h4>
+                <p>
+                  Retail teams need to interpret sales, inventory and
+                  customer data quickly, often using multiple reporting tools.
+                </p>
+
+                <h4>Proposed Solution</h4>
+                <p>
+                  A retail copilot that could answer business questions,
+                  summarize trends and surface relevant operational insights
+                  from authorized data sources.
+                </p>
+
+                <h4>Architecture Direction</h4>
+                <ul>
+                  <li>Retail data ingestion and transformation</li>
+                  <li>Business metrics and analytics layer</li>
+                  <li>Natural-language query interface</li>
+                  <li>RAG over approved business documentation</li>
+                  <li>Role-based dashboards and reporting</li>
+                </ul>
+
+                <h4>Design Considerations</h4>
+                <p>
+                  Data permissions, accurate calculations, traceable
+                  answers and separation between analytical facts and AI-generated summaries.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 RETAIL SUPPLY CHAIN -->
+          <article class="project-card" data-category="agentic ml industry"
+            data-search="retail supply chain optimization agentic AI logistics inventory demand forecasting procurement planning">
+            <div class="project-visual">
+              <span class="visual-index">PROJECT / 005</span>
+              <span class="visual-category">Supply Chain AI</span>
+              <div class="visual-icon">🚚</div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-topline">
+                <span class="project-type">Agentic AI · Optimization</span>
+                <span class="concept-badge">Concept Architecture</span>
+              </div>
+
+              <h3>Retail Supply Chain Optimization & Agentic AI</h3>
+
+              <p class="project-description">
+                A proposed multi-agent supply-chain intelligence system
+                for demand planning, inventory coordination, logistics
+                insights and decision-support automation.
+              </p>
+
+              <div class="feature-title">Core Capabilities</div>
+              <ul class="feature-list">
+                <li>Demand forecasting</li>
+                <li>Inventory optimization</li>
+                <li>Multi-agent coordination</li>
+                <li>Supply risk monitoring</li>
+                <li>Logistics decision support</li>
+                <li>Planning recommendations</li>
+              </ul>
+
+              <div class="tech-stack">
+                <span class="tech">Python</span>
+                <span class="tech">Agentic AI</span>
+                <span class="tech">LangGraph</span>
+                <span class="tech">Machine Learning</span>
+                <span class="tech">SQL</span>
+                <span class="tech">Optimization</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="details-toggle" aria-expanded="false">
+                  Explore Architecture ↗
+                </button>
+                <span class="project-number">05 / 07</span>
+              </div>
+
+              <div class="project-details">
+                <h4>Problem Space</h4>
+                <p>
+                  Supply-chain planning involves multiple connected
+                  decisions across demand, inventory, procurement and
+                  logistics. Delays or inaccurate planning can create
+                  operational inefficiencies.
+                </p>
+
+                <h4>Proposed Solution</h4>
+                <p>
+                  A coordinated agent-based architecture where specialized
+                  agents analyze different planning areas and prepare
+                  recommendations for human approval.
+                </p>
+
+                <h4>Possible Agent Roles</h4>
+                <ul>
+                  <li>Demand forecasting agent</li>
+                  <li>Inventory planning agent</li>
+                  <li>Procurement analysis agent</li>
+                  <li>Logistics coordination agent</li>
+                  <li>Risk monitoring and reporting agent</li>
+                </ul>
+
+                <h4>Design Considerations</h4>
+                <p>
+                  Shared state, tool permissions, planning constraints,
+                  conflict resolution and human approval before operational actions.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 KERALA FLOOD RELIEF -->
+          <article class="project-card" data-category="agentic ml"
+            data-search="kerala flood relief coordination agent disaster management emergency drone GPS rescue alerts risk prediction">
+            <div class="project-visual">
+              <span class="visual-index">PROJECT / 006</span>
+              <span class="visual-category">DisasterTech AI</span>
+              <div class="visual-icon">🌊</div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-topline">
+                <span class="project-type">Agentic AI · Public Safety</span>
+                <span class="concept-badge">Concept Architecture</span>
+              </div>
+
+              <h3>Kerala Flood Relief Coordination Agent 3.0</h3>
+
+              <p class="project-description">
+                A proposed AI-powered disaster coordination platform
+                designed to support flood monitoring, emergency
+                communication, rescue coordination and relief operations.
+              </p>
+
+              <div class="feature-title">Core Capabilities</div>
+              <ul class="feature-list">
+                <li>Live GPS location tracking</li>
+                <li>Drone-assisted aerial monitoring</li>
+                <li>Disaster detection and monitoring</li>
+                <li>Emergency contact management</li>
+                <li>Rescue and relief coordination</li>
+                <li>Dynamic risk-alert dashboard</li>
+                <li>One-touch calling and messaging</li>
+                <li>Real-time notifications</li>
+              </ul>
+
+              <div class="tech-stack">
+                <span class="tech">Python</span>
+                <span class="tech">Agentic AI</span>
+                <span class="tech">Computer Vision</span>
+                <span class="tech">GPS / Maps</span>
+                <span class="tech">IoT</span>
+                <span class="tech">Real-time Systems</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="details-toggle" aria-expanded="false">
+                  Explore Architecture ↗
+                </button>
+                <span class="project-number">06 / 07</span>
+              </div>
+
+              <div class="project-details">
+                <h4>Problem Space</h4>
+                <p>
+                  During floods and other emergencies, responders may
+                  need to coordinate information about affected people,
+                  locations, resources and changing risk conditions.
+                </p>
+
+                <h4>Proposed Solution</h4>
+                <p>
+                  A unified coordination platform designed to connect
+                  location information, incident reports, aerial monitoring,
+                  emergency contacts and relief-resource visibility.
+                </p>
+
+                <h4>Key System Modules</h4>
+                <ul>
+                  <li>GPS tracking for affected people, responders and assets</li>
+                  <li>Drone integration for aerial monitoring and rescue support</li>
+                  <li>Emergency friend and family contact management</li>
+                  <li>One-touch emergency calling and messaging options</li>
+                  <li>Live disaster monitoring and situation updates</li>
+                  <li>Dynamic dashboard with real-time notifications</li>
+                  <li>Risk levels: green, yellow and red alerts</li>
+                  <li>Prediction and risk assessment support</li>
+                </ul>
+
+                <h4>Design Considerations</h4>
+                <p>
+                  Location privacy, unreliable network conditions,
+                  verified emergency information, resilient communications
+                  and human-led emergency decisions are essential.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 07 PHYSICAL AI -->
+          <article class="project-card" data-category="robotics ml agentic"
+            data-search="physical AI autonomous robotics intelligence platform robotics computer vision perception navigation sensors">
+            <div class="project-visual">
+              <span class="visual-index">PROJECT / 007</span>
+              <span class="visual-category">Physical AI</span>
+              <div class="visual-icon">🤖</div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-topline">
+                <span class="project-type">Robotics · Autonomous Systems</span>
+                <span class="concept-badge">Concept Architecture</span>
+              </div>
+
+              <h3>Physical AI & Autonomous Robotics Intelligence Platform</h3>
+
+              <p class="project-description">
+                A proposed intelligent robotics architecture exploring
+                the integration of AI perception, autonomous decision-making,
+                sensor inputs and robotic control systems.
+              </p>
+
+              <div class="feature-title">Core Capabilities</div>
+              <ul class="feature-list">
+                <li>AI-powered visual perception</li>
+                <li>Sensor data interpretation</li>
+                <li>Autonomous navigation concepts</li>
+                <li>Object and environment detection</li>
+                <li>Intelligent task planning</li>
+                <li>Robotics decision support</li>
+              </ul>
+
+              <div class="tech-stack">
+                <span class="tech">Python</span>
+                <span class="tech">Computer Vision</span>
+                <span class="tech">Deep Learning</span>
+                <span class="tech">ROS 2</span>
+                <span class="tech">Sensors</span>
+                <span class="tech">Edge AI</span>
+              </div>
+
+              <div class="project-actions">
+                <button class="details-toggle" aria-expanded="false">
+                  Explore Architecture ↗
+                </button>
+                <span class="project-number">07 / 07</span>
+              </div>
+
+              <div class="project-details">
+                <h4>Problem Space</h4>
+                <p>
+                  Autonomous robotic systems need to interpret their
+                  surroundings, process sensor information and select
+                  suitable actions while operating under physical constraints.
+                </p>
+
+                <h4>Proposed Solution</h4>
+                <p>
+                  A modular architecture exploring how perception,
+                  planning and control components could work together
+                  in an intelligent robotic platform.
+                </p>
+
+                <h4>Architecture Direction</h4>
+                <ul>
+                  <li>Camera and sensor data acquisition</li>
+                  <li>Computer vision and object perception</li>
+                  <li>Environment representation and localization</li>
+                  <li>Task planning and decision-making</li>
+                  <li>Robotics middleware and control interfaces</li>
+                </ul>
+
+                <h4>Design Considerations</h4>
+                <p>
+                  Simulation-first development, safety boundaries,
+                  hardware constraints and controlled testing before
+                  real-world autonomous operation.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <div class="no-results" id="noResults">
+            <h3>No matching projects found.</h3>
+            <p>Try another keyword or select a different category.</p>
+          </div>
+
+        </div>
+
+        <!-- TRANSPARENCY -->
+        <div class="transparency">
+          <div class="transparency-icon">ⓘ</div>
+          <div>
+            <strong>Project Status & Transparency</strong>
+            <p>
+              The projects presented on this page describe proposed
+              portfolio concepts and system architectures. Technologies
+              and features represent design directions, not a claim that
+              every component has been implemented, tested or deployed.
+              Implementation status, source code and live demonstrations
+              will be added when available.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ENGINEERING APPROACH -->
+    <section class="approach">
+      <div class="container">
+        <div class="section-heading">
+          <div class="section-label">// 02 — Engineering Philosophy</div>
+          <h2>Beyond the <span class="gradient-text">Code.</span></h2>
+          <p>
+            My approach focuses on understanding real problems,
+            designing reliable systems and exploring how intelligent
+            technologies can work together.
+          </p>
+        </div>
+
+        <div class="approach-grid">
+          <div class="approach-card">
+            <div class="approach-icon">🧠</div>
+            <h3>AI-First Thinking</h3>
+            <p>
+              Exploring machine learning, deep learning, LLMs,
+              RAG and agentic workflows to design intelligent
+              problem-solving systems.
+            </p>
+          </div>
+
+          <div class="approach-card">
+            <div class="approach-icon">⚙️</div>
+            <h3>End-to-End Engineering</h3>
+            <p>
+              Considering frontend experiences, backend services,
+              APIs, databases, system architecture and deployment
+              requirements together.
+            </p>
+          </div>
+
+          <div class="approach-card">
+            <div class="approach-icon">🔐</div>
+            <h3>Responsible Innovation</h3>
+            <p>
+              Prioritizing security, privacy, reliability,
+              explainability and human oversight when designing
+              intelligent applications.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section class="contact-cta">
+      <div class="container">
+        <div class="section-label">// 03 — Collaboration</div>
+        <h2>Have an <span class="gradient-text">Interesting Idea?</span></h2>
+        <p>
+          Interested in AI engineering, GenAI, Agentic AI,
+          software development or building intelligent products?
+          Let's connect and explore possibilities.
+        </p>
+
+        <a href="contact.html" class="btn btn-primary">
+          Let's Connect ↗
+        </a>
+        <a href="mailto:pa.mohammedhamil89@gmail.com"
+          class="btn btn-outline">
+          Email Me
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <p>© 2026 HAMIL.AI · P A Mohammed Hamil</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/pa-mohammed-hamil"
+          target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // MOBILE NAVIGATION
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // PROJECT EXPAND / COLLAPSE
+    document.querySelectorAll(".details-toggle").forEach(button => {
+      button.addEventListener("click", () => {
+        const card = button.closest(".project-card");
+        const expanded = card.classList.toggle("expanded");
+
+        button.setAttribute("aria-expanded", String(expanded));
+        button.textContent = expanded
+          ? "Close Details ↑"
+          : "Explore Architecture ↗";
+      });
+    });
+
+    // CATEGORY FILTER + SEARCH
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const searchInput = document.getElementById("projectSearch");
+    const cards = [...document.querySelectorAll(".project-card")];
+    const resultsLine = document.getElementById("resultsLine");
+    const noResults = document.getElementById("noResults");
+
+    let activeFilter = "all";
+
+    function filterProjects() {
+      const query = searchInput.value.toLowerCase().trim();
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const categories = card.dataset.category.split(" ");
+        const searchable = (
+          card.dataset.search + " " + card.innerText
+        ).toLowerCase();
+
+        const matchesCategory =
+          activeFilter === "all" || categories.includes(activeFilter);
+
+        const matchesSearch = searchable.includes(query);
+        const visible = matchesCategory && matchesSearch;
+
+        card.style.display = visible ? "flex" : "none";
+
+        if (visible) visibleCount++;
+      });
+
+      noResults.style.display = visibleCount === 0 ? "block" : "none";
+
+      resultsLine.textContent =
+        `SHOWING ${visibleCount} OF ${cards.length} PROJECTS`;
+    }
+
+    filterButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        filterButtons.forEach(item => item.classList.remove("active"));
+        button.classList.add("active");
+
+        activeFilter = button.dataset.filter;
+        filterProjects();
+      });
+    });
+
+    searchInput.addEventListener("input", filterProjects);
+  </script>
+
+</body>
+</html>
